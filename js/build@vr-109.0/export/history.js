@@ -13,7 +13,7 @@ function showHistoryPanel() {
     ).join("");
 
     openPanel(
-        "Creativum - History",
+        "Clayium - History",
         `<h3 class="panel-heading">Browsing History</h3>
 
          <p class="panel-description">
@@ -41,11 +41,11 @@ function showHistoryPanel() {
         () => $("history-file").click();
 
     $("export-history").onclick =
-        () => exportJSON("creativum-history.json", historyData);
+        () => exportJSON("clayium-history.json", historyData);
 
     $("clear-history").onclick = () => {
         historyData = [];
-        save("creativum_history", []);
+        save("clayium_history", []);
         showHistoryPanel();
         setStatus("History cleared.");
     };
@@ -80,7 +80,7 @@ function showHistoryPanel() {
         button.onclick = () => {
             historyData.splice(Number(button.dataset.removeHistory), 1);
 
-            save("creativum_history", historyData);
+            save("clayium_history", historyData);
 
             showHistoryPanel();
         };
