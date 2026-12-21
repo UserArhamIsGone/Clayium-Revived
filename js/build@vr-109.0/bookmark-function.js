@@ -46,7 +46,7 @@ function toggleBookmark() {
     if (existing !== -1) {
         bookmarks.splice(existing, 1);
 
-        save("creativum_bookmarks", bookmarks);
+        save("clayium_bookmarks", bookmarks);
         renderBookmarks();
         refreshBookmarkStar();
 
@@ -61,7 +61,7 @@ function toggleBookmark() {
 
     bookmarks = dedupeBookmarks(bookmarks);
 
-    save("creativum_bookmarks", bookmarks);
+    save("clayium_bookmarks", bookmarks);
     renderBookmarks();
     refreshBookmarkStar();
 
