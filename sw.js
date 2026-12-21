@@ -1,4 +1,4 @@
-/* Creativum Scramjet 3 service-worker entry point.
+/* Clayium Scramjet 3 service-worker entry point.
    Keep this file classic: Scramjet's generated controller bundle is loaded
    with importScripts and installs its own lifecycle handlers. */
 importScripts("./public/scramjet/controller.sw.js");
