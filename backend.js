@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /*
-    Creativum account server.
+    Clayium account server.
 
     One file, no packages: Node.js 22 or newer (its built-in SQLite keeps the
     accounts; without it, a JSON file does). Run it with
@@ -327,7 +327,7 @@ async function handle(request, response) {
     }
 
     if (route === "GET /") {
-        send(response, 200, { name: "Creativum accounts", ok: true, api: "/api" });
+        send(response, 200, { name: "Clayium accounts", ok: true, api: "/api" });
         return;
     }
     if (route === "GET /api/health") {
@@ -439,5 +439,5 @@ http.createServer((request, response) => {
         if (!response.headersSent) fail(response, 500, "server-error", "Something went wrong on the server.");
     });
 }).listen(PORT, "0.0.0.0", () => {
-    console.log("Creativum accounts listening on port " + PORT + " (" + store.kind + " storage in " + DATA_DIR + ")");
+    console.log("Clayium accounts listening on port " + PORT + " (" + store.kind + " storage in " + DATA_DIR + ")");
 });
