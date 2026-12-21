@@ -87,7 +87,7 @@ async function importBookmarksFile(file) {
 
     bookmarks = dedupeBookmarks([...fresh, ...bookmarks]);
 
-    save("creativum_bookmarks", bookmarks);
+    save("clayium_bookmarks", bookmarks);
 
     renderBookmarks();
     refreshBookmarkStar();
