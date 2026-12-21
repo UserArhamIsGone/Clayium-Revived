@@ -2,7 +2,7 @@
 
 function showExtensions() {
     openPanel(
-        "Creativum Extensions",
+        "Clayium Extensions",
         `<h3 class="panel-heading">Extensions</h3>
 
          <p class="panel-description">
@@ -50,7 +50,7 @@ function showExtensions() {
                 <img src="${EXTENSION_ICON}" alt="Extension">
                 <div>
                     <strong>Extension Manager</strong>
-                    <small>Creativum extension framework</small>
+                    <small>Clayium extension framework</small>
                 </div>
             </div>
 
@@ -64,7 +64,7 @@ function showExtensions() {
     $("vpn-toggle").onchange = event => {
         settings.autoVPN = event.target.checked;
 
-        save("creativum_settings", settings);
+        save("clayium_settings", settings);
 
         $("vpn-status").textContent =
             "Preview status: " +
