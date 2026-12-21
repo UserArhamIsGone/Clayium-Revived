@@ -51,4 +51,4 @@ function dedupeBookmarks(items) {
 }
 
 bookmarks = dedupeBookmarks(bookmarks);
-save("creativum_bookmarks", bookmarks);
+save("clayium_bookmarks", bookmarks);
