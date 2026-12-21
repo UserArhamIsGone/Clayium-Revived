@@ -22,7 +22,7 @@ class BrowserWindow(QMainWindow):
     def __init__(self, url: str):
         super().__init__()
 
-        self.setWindowTitle("Creativum Browser")
+        self.setWindowTitle("Clayium Browser")
         # Set a reasonable default size
         self.resize(1280, 800)
 
@@ -99,7 +99,7 @@ class BrowserWindow(QMainWindow):
 def main():
     # NO sys.exit() wrapper - app.exec() keeps browser open indefinitely
     app = QApplication(sys.argv)
-    url = "https://the-creative-master.github.io/Creativum/"
+    url = "https://the-creative-master.github.io/Clayium/"
     window = BrowserWindow(url)
     # Start the application event loop
     # The window stays open via app.exec() - NO auto-close
