@@ -1,4 +1,4 @@
-# Creativum - A web browser running in a web browser
+# Clayium - A web browser running in a web browser
 
 
 <img width="1364" height="766" alt="image" src="https://github.com/user-attachments/assets/146925bd-1c2b-4bf1-bce0-1402e892790c" />
@@ -12,7 +12,7 @@
 An **web UI** inspired by Windows 8/8.1 and 10, the latest Chrome updates, and a very lightweight look.
 ## Inspirations
 
-Creativum inspires multiple products, including:
+Clayium inspires multiple products, including:
 
 - **Windows 8/8.1**: Introduced the Metro theme
 - **Windows 10**: Refined the whole Metro theme by bringing the start menu back
@@ -23,26 +23,26 @@ Creativum inspires multiple products, including:
 ## Features
 
 - **Incognito Windows** - Includes Incognito mode for browsing privately
-- **Eight Windows looks** - Settings → Appearance, the Themes entry in the menu or `creativum://themes` switch the whole window between Windows 95, 98, XP, Vista, 7, 8, 10 and 11. The choice is applied at once, without a relaunch, and remembered. 95/98 use [98.css](https://github.com/jdan/98.css), XP uses [XP.css](https://github.com/botoxparty/XP.css), Vista and 7 use [7.css](https://github.com/khang-nd/7.css), and 8/10/11 are drawn by Creativum's own `public/themes/modern.css`, each its own look: Windows 8 with a sky-blue frame and the grey tab strip of its browser, Windows 10 in white over the deep blue of its desktop with a blue edge on the active tab, Windows 11 in Mica with rounded corners; all of them are shipped in `public/themes/`
+- **Eight Windows looks** - Settings → Appearance, the Themes entry in the menu or `clayium://themes` switch the whole window between Windows 95, 98, XP, Vista, 7, 8, 10 and 11. The choice is applied at once, without a relaunch, and remembered. 95/98 use [98.css](https://github.com/jdan/98.css), XP uses [XP.css](https://github.com/botoxparty/XP.css), Vista and 7 use [7.css](https://github.com/khang-nd/7.css), and 8/10/11 are drawn by Clayium's own `public/themes/modern.css`, each its own look: Windows 8 with a sky-blue frame and the grey tab strip of its browser, Windows 10 in white over the deep blue of its desktop with a blue edge on the active tab, Windows 11 in Mica with rounded corners; all of them are shipped in `public/themes/`
 - **Tabbed browsing** - Includes tabs for tabbed browsing, pinned tabs, a right-click menu on tabs (New tab, Reload, Duplicate, Pin, Reopen closed tab, Close tab, Close other tabs, Close tabs to the right), Ctrl+Shift+T to reopen the last closed tab, Ctrl+1 to Ctrl+9 and Ctrl+Shift+PageUp/PageDown to pick and move tabs, a double-click on the tab strip for a new tab, and a middle-click on a bookmark to open it in a new tab
 - **Zoom** - The status bar has zoom out, the zoom level (click to reset) and zoom in; Ctrl and +/−/0 work too. Each tab has its own zoom, and an experiment can remember the zoom per website
-- **Search engine** - Chrome (the default: Google's results), Bing, DuckDuckGo (at duckduckgo.com), Yahoo, Brave and Yandex, chosen with a button on `creativum://search-engine` (also reachable from Settings → Search). The choice is saved at once; searches from the address bar and the New Tab page go through it, and its own page is what the Home button and a new tab open. There is no separate homepage setting
-- **Wisp URL support** - Websites are loaded through a Wisp server and shown inside Creativum, so websites that refuse to be embedded still work. It is enabled by default and set to `wss://anura.pro`; the server can be changed and tested under Settings → Network, and `creativum://wisp` shows a step-by-step report of the Wisp connection. A page whose request fails on its first try (the worker just replaced, the connection not open yet) is tried again instead of showing an error until reloaded
+- **Search engine** - Chrome (the default: Google's results), Bing, DuckDuckGo (at duckduckgo.com), Yahoo, Brave and Yandex, chosen with a button on `clayium://search-engine` (also reachable from Settings → Search). The choice is saved at once; searches from the address bar and the New Tab page go through it, and its own page is what the Home button and a new tab open. There is no separate homepage setting
+- **Wisp URL support** - Websites are loaded through a Wisp server and shown inside Clayium, so websites that refuse to be embedded still work. It is enabled by default and set to `wss://anura.pro`; the server can be changed and tested under Settings → Network, and `clayium://wisp` shows a step-by-step report of the Wisp connection. A page whose request fails on its first try (the worker just replaced, the connection not open yet) is tried again instead of showing an error until reloaded
 - **Split Tabs** - Settings → Tabs → Split Tabs, then click one tab and another: both are active side by side and the address bar follows the first one. The split button in the toolbar splits the current tab with the next one just as before
-- **Closed screen** - Closing Creativum shows the shutdown screen of the chosen look (the amber "It's now safe to turn off your computer." of Windows 95 and 98, the orange blocks of XP, the ring of Vista and later) with a Reopen Creativum button, instead of a small dialog
-- **Creativum Pig** - `creativum://pig` is the one game, the way Chrome has the dinosaur: an endless runner in the spirit of the dinosaur (jump the hay bales and fences, duck under the crows, night falls after 700 points) with pixel-art sprites, drawn in the colours of the chosen Windows look (the teal desktop and silver of 95 and 98, the Luna blue of XP, the Aero sky of Vista and 7, the flat blue of 8 and 10, the light of 11) and redrawn at once when the look changes; the best result is kept in the browser
-- **Creativum URLs** - `creativum://creativum-urls` lists every page of Creativum itself (nothing but `creativum://` addresses), grouped and filterable, each one click away
-- **Tool pages** - `creativum://bookmarks` (search, open, remove), `creativum://history` (search, clear), `creativum://notes` (a page of notes saved as you type), `creativum://todo`, `creativum://calculator`, `creativum://password` (a random password made in the page), `creativum://shortcuts` and `creativum://whats-new`
-- **More creativum:// pages** - `creativum://about` (version, look, engine, homepage, user agent, what is stored), `creativum://themes`, `creativum://newtab`, `creativum://flags`, `creativum://wisp`, `creativum://pig` (the one game)
-- **Creativum flags** - Type `creativum://flags` in the address bar to turn browser experiments on or off (28 of them): startup, tabs, privacy and appearance. A choice applies at once; only the two read at startup (restoring tabs, reopening the tabs from last time) wait for a refresh, and their notice goes away once Creativum has been refreshed. Among them: **Vertical Tabs** (the tab strip in a column down the left of the window), a clock in the status bar (with seconds if wanted), hiding the zoom buttons, tabs below the page, opening address bar searches in a new tab, the cursor in the address bar of a new tab, the search-tabs button, opening the bookmarks bar in a new tab, and **capturing the keyboard in full screen** (Chrome and Edge): in full screen every shortcut works, even keys the browser otherwise keeps for itself such as Ctrl+T, Ctrl+W, Ctrl+Shift+T and Ctrl+L; press F11 or hold Esc to leave
-- **Creativum Docs** - `creativum://docs` explains everything: getting started, tabs, every keyboard shortcut, every Creativum page, the looks, Settings, search, every experiment and your data, with tables made from the browser's own lists. It is in the menu, on `creativum://creativum-urls` and on the About page
-- **Search tabs, clear data, backup** - Ctrl+Shift+A (or the button in the tab strip) searches the open tabs by title or address; Clear Browsing Data (menu, or Ctrl+Shift+Delete) removes history, exports, bookmarks, notes, the to-do list or the settings each on its own; Settings → Data Management saves a backup of everything Creativum keeps and restores one. F11 is full screen and Alt+Enter opens the typed address in a new tab
+- **Closed screen** - Closing Clayium shows the shutdown screen of the chosen look (the amber "It's now safe to turn off your computer." of Windows 95 and 98, the orange blocks of XP, the ring of Vista and later) with a Reopen Clayium button, instead of a small dialog
+- **Clayium Pig** - `clayium://pig` is the one game, the way Chrome has the dinosaur: an endless runner in the spirit of the dinosaur (jump the hay bales and fences, duck under the crows, night falls after 700 points) with pixel-art sprites, drawn in the colours of the chosen Windows look (the teal desktop and silver of 95 and 98, the Luna blue of XP, the Aero sky of Vista and 7, the flat blue of 8 and 10, the light of 11) and redrawn at once when the look changes; the best result is kept in the browser
+- **Clayium URLs** - `clayium://clayium-urls` lists every page of Clayium itself (nothing but `clayium://` addresses), grouped and filterable, each one click away
+- **Tool pages** - `clayium://bookmarks` (search, open, remove), `clayium://history` (search, clear), `clayium://notes` (a page of notes saved as you type), `clayium://todo`, `clayium://calculator`, `clayium://password` (a random password made in the page), `clayium://shortcuts` and `clayium://whats-new`
+- **More clayium:// pages** - `clayium://about` (version, look, engine, homepage, user agent, what is stored), `clayium://themes`, `clayium://newtab`, `clayium://flags`, `clayium://wisp`, `clayium://pig` (the one game)
+- **Clayium flags** - Type `clayium://flags` in the address bar to turn browser experiments on or off (28 of them): startup, tabs, privacy and appearance. A choice applies at once; only the two read at startup (restoring tabs, reopening the tabs from last time) wait for a refresh, and their notice goes away once Clayium has been refreshed. Among them: **Vertical Tabs** (the tab strip in a column down the left of the window), a clock in the status bar (with seconds if wanted), hiding the zoom buttons, tabs below the page, opening address bar searches in a new tab, the cursor in the address bar of a new tab, the search-tabs button, opening the bookmarks bar in a new tab, and **capturing the keyboard in full screen** (Chrome and Edge): in full screen every shortcut works, even keys the browser otherwise keeps for itself such as Ctrl+T, Ctrl+W, Ctrl+Shift+T and Ctrl+L; press F11 or hold Esc to leave
+- **Clayium Docs** - `clayium://docs` explains everything: getting started, tabs, every keyboard shortcut, every Clayium page, the looks, Settings, search, every experiment and your data, with tables made from the browser's own lists. It is in the menu, on `clayium://clayium-urls` and on the About page
+- **Search tabs, clear data, backup** - Ctrl+Shift+A (or the button in the tab strip) searches the open tabs by title or address; Clear Browsing Data (menu, or Ctrl+Shift+Delete) removes history, exports, bookmarks, notes, the to-do list or the settings each on its own; Settings → Data Management saves a backup of everything Clayium keeps and restores one. F11 is full screen and Alt+Enter opens the typed address in a new tab
 
 And so much more!
 
 ## Credits
 
-Credits © 2024-2026 Creativum. Chromium and epoxy-tls retain their respective upstream copyrights.
+Credits © 2024-2026 Clayium. Chromium and epoxy-tls retain their respective upstream copyrights.
 
 98.css is by Jordan Scales, XP.css by Adam Hammad and Jordan Scales, and 7.css by Khang Nguyen Duy; all three are MIT licensed (see `public/themes/LICENSE.*.txt`).
 
@@ -74,24 +74,24 @@ edge. HTTP/2 for inbound browser-to-backend traffic must be enabled by the
 TLS-terminating reverse proxy; the Python app enforces HTTP/2 on outbound
 backend-to-destination requests.
 
-The browser's Wisp transport is separate from this fetcher. Creativum uses the
+The browser's Wisp transport is separate from this fetcher. Clayium uses the
 bundled `wisp/epoxy-bundled.js` client for Wisp/TLS requests and retries one
 transient HTTP/2 stream/protocol failure with a fresh Wisp connection.
 
 ## Accounts and sync (optional)
 
-Accounts are optional. Creativum works fully without one; the only things that
-ask for a sign-in are the experiments (`creativum://flags`) and the looks
-(`creativum://themes`, Settings → Appearance). Signed in, an account also
+Accounts are optional. Clayium works fully without one; the only things that
+ask for a sign-in are the experiments (`clayium://flags`) and the looks
+(`clayium://themes`, Settings → Appearance). Signed in, an account also
 keeps bookmarks, history, settings, notes, the to-do list and the list of sites
 to darken the same on every device: a change is pushed a moment after it is
 made, and signing in on another device merges its lists with the ones on the
 server and keeps the newer value for everything else.
 
-The first start opens `creativum://setup`, a short setup page (welcome, look,
+The first start opens `clayium://setup`, a short setup page (welcome, look,
 search engine, account, done) with Windows 11 preselected; it is offered again
-from the menu and the Creativum URLs page. The account page is
-`creativum://account`, also under Settings → Account.
+from the menu and the Clayium URLs page. The account page is
+`clayium://account`, also under Settings → Account.
 
 ### Hosting the account server
 
@@ -102,7 +102,7 @@ only throttling is on repeated failed sign-ins, so that guessing a password is
 slow. Passwords are hashed with scrypt; sessions last 30 days.
 
 ```sh
-PORT=8787 DATA_DIR=/var/lib/creativum node backend.js
+PORT=8787 DATA_DIR=/var/lib/clayium node backend.js
 ```
 
 | Setting          | Meaning                                                       | Default        |
