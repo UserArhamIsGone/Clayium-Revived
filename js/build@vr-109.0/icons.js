@@ -80,9 +80,9 @@ const MENU_ICONS = {
 
 function showMainMenu() {
     openPanel(
-        "Creativum Menu",
+        "Clayium Menu",
         `
-        <h3 class="panel-heading">Creativum Menu</h3>
+        <h3 class="panel-heading">Clayium Menu</h3>
 
         <p class="panel-description">
             Browse and manage your browser.
@@ -120,12 +120,12 @@ function showMainMenu() {
 
             <div class="menu-button-list">
                 ${menuButton("menu-user-agent", MENU_ICONS.userAgent, "User-Agent Check")}
-                ${menuButton("menu-about", MENU_ICONS.about, "About Creativum")}
+                ${menuButton("menu-about", MENU_ICONS.about, "About Clayium")}
             </div>
         </section>
 
         <div class="menu-version">
-            Creativum ${BROWSER_VERSION}
+            Clayium ${BROWSER_VERSION}
         </div>
         `
     );
@@ -188,12 +188,12 @@ function showMainMenu() {
 
     $("menu-about").onclick = () => {
         showModal(
-            "About Creativum",
+            "About Clayium",
             `
             <div style="text-align:center;padding:12px 5px;">
                 <img
                     src="https://i.postimg.cc/CRgv1Nmd/image.png"
-                    alt="Creativum icon"
+                    alt="Clayium icon"
                     style="
                         width:88px;
                         height:88px;
@@ -203,13 +203,13 @@ function showMainMenu() {
                 >
 
                 <h2 style="margin:0 0 12px;">
-                    Creativum ${BROWSER_VERSION}
+                    Clayium ${BROWSER_VERSION}
                 </h2>
 
                 <p>An Chromium-like interface built using HTML.</p>
                 <p>Includes Incognito tab mode for secure browsing.</p>
                 <p>Colorful web. On your way.</p>
-                <p>Copyright © 2023-2026 Creativum</p>
+                <p>Copyright © 2023-2026 Clayium</p>
                 <p>
                     <small>
                         This is running on your web browser. 
@@ -250,7 +250,7 @@ function showUserAgentCheck() {
         <div class="ua-check">
             <p class="panel-description">
                 Browser and device information reported to this page by the
-                browser running Creativum. This information is displayed locally
+                browser running Clayium. This information is displayed locally
                 and is not sent to a server by this feature.
             </p>
 
