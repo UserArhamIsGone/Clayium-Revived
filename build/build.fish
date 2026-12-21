@@ -2,12 +2,12 @@
 #!/usr/bin/env fish
 
 # ==========================================
-# Creativum Build System
+# Clayium Build System
 # Version: 162.6.9923.1147
 # Shell: Fish
 # ==========================================
 
-set -l PROJECT_NAME "Creativum"
+set -l PROJECT_NAME "Clayium"
 set -l VERSION "162.6.9923.1147"
 set -l BUILD_DIR "dist"
 
@@ -54,7 +54,7 @@ end
 # Generate version file
 echo "[3/4] Generating version information..."
 
-echo "Creativum $VERSION" > $BUILD_DIR/version.txt
+echo "Clayium $VERSION" > $BUILD_DIR/version.txt
 
 # Finish
 echo "[4/4] Build complete!"
