@@ -1,0 +1,4 @@
+# Creativum is a static site: index.html plus CSS/JS assets, no build step required.
+[build]
+  publish = "."
+  command = ""

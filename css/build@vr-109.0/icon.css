@@ -1,0 +1,10 @@
+/* CREATIVUM WINDOW ICON */
+
+.creativum-window-icon {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin-right: 6px;
+    vertical-align: middle;
+}
