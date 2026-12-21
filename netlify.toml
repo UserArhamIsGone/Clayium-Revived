@@ -1,4 +1,4 @@
-# Creativum is a static site: index.html plus CSS/JS assets, no build step required.
+# Clayium is a static site: index.html plus CSS/JS assets, no build step required.
 [build]
   publish = "."
   command = ""
