@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Creativum is a browser-inspired web app with customizable Windows themes, tabs, bookmarks, and web browsing powered by Scramjet.">
+<meta name="description" content="Clayium is a browser-inspired web app with customizable Windows themes, tabs, bookmarks, and web browsing powered by Scramjet.">
 <meta name="theme-color" content="#b7d6ef">
-<title>Creativum 163.0.1214.0001</title>
+<title>Clayium 163.0.1214.0001</title>
 
 <link rel="icon" type="image/png"
       href="public/64x64.png">
@@ -31,7 +31,7 @@ html, body {
     overflow: hidden;
 }
 
-/* Use Segoe UI throughout the Creativum interface without overriding
+/* Use Segoe UI throughout the Clayium interface without overriding
    each theme's own font shorthand or the browser's monospace fields. */
 html, body, body * {
     font-family: var(--w7-font-family);
@@ -44,9 +44,9 @@ body {
         linear-gradient(135deg, #b3d5ed, #7298bd);
 }
 
-/* CREATIVUM WINDOW ICON */
+/* CLAYIUM WINDOW ICON */
 
-.creativum-window-icon {
+.clayium-window-icon {
     width: 18px;
     height: 18px;
     object-fit: contain;
@@ -517,7 +517,7 @@ html:not([data-theme="vista"]) #modal .title-bar-controls button {
     overflow: hidden;
 }
 
-.creativum-site-frame {
+.clayium-site-frame {
     display: block;
     width: 100%;
     height: 100%;
@@ -1139,7 +1139,7 @@ html:not([data-theme="vista"]) #modal .title-bar-controls button {
     display: none;
 }
 
-/* CLOSED SCREEN. The colours of each look are in creativum-themes.css
+/* CLOSED SCREEN. The colours of each look are in clayium-themes.css
    (--c-closed-*); this is only the layout. */
 
 #closed-screen {
@@ -1266,7 +1266,7 @@ html:not([data-theme="vista"]) #modal .title-bar-controls button {
     font-size: 14px;
 }
 
-/* STATUS BAR CLOCK (creativum://flags) */
+/* STATUS BAR CLOCK (clayium://flags) */
 
 #status-clock {
     flex: 0 0 auto;
@@ -1275,13 +1275,13 @@ html:not([data-theme="vista"]) #modal .title-bar-controls button {
     font-variant-numeric: tabular-nums;
 }
 
-/* HIDE THE ZOOM BUTTONS (creativum://flags) */
+/* HIDE THE ZOOM BUTTONS (clayium://flags) */
 
 .hide-zoom #status-zoom {
     display: none;
 }
 
-/* TABS BELOW THE PAGE (creativum://flags): the strip is moved to the end
+/* TABS BELOW THE PAGE (clayium://flags): the strip is moved to the end
    of the window body, right above the status bar. */
 
 .tabs-below #tab-menu {
@@ -1295,7 +1295,7 @@ html:not([data-theme="vista"]) #modal .title-bar-controls button {
     display: none !important;
 }
 
-/* COMPACT TABS (creativum://flags) */
+/* COMPACT TABS (clayium://flags) */
 
 .compact-tabs #tab-menu {
     min-height: 32px;
@@ -1327,7 +1327,7 @@ html:not([data-theme="vista"]) #modal .title-bar-controls button {
     font-size: 10px;
 }
 
-/* TABS IN A COLUMN (creativum://flags): the strip stands down the left
+/* TABS IN A COLUMN (clayium://flags): the strip stands down the left
    of the window and the rest of the body moves aside for it. The
    strip is placed against the body, so the toolbar, the bookmarks bar
    and the page keep their order beside it. */
@@ -1599,8 +1599,8 @@ html:not([data-theme="vista"]) #modal .title-bar-controls button {
     font: 12px "Segoe UI","SegoeUI","Noto Sans",sans-serif;
     color: #444;
 }
-:root[data-theme="10"] #browser > .title-bar .creativum-window-icon ,
-:root[data-theme="11"] #browser > .title-bar .creativum-window-icon {
+:root[data-theme="10"] #browser > .title-bar .clayium-window-icon ,
+:root[data-theme="11"] #browser > .title-bar .clayium-window-icon {
     width: 16px;
     height: 16px;
     margin-right: 8px;
@@ -1649,7 +1649,7 @@ html:not([data-theme="vista"]) #modal .title-bar-controls button {
 }
 
 
-/* Slightly deepen the top title bar behind the Creativum version label. */
+/* Slightly deepen the top title bar behind the Clayium version label. */
 :root[data-theme="10"] #browser > .title-bar {
     background: #e9e9e9 !important;
 }
@@ -2787,7 +2787,7 @@ button:not(.title-bar-controls button):focus-visible {
 
 </style>
 
-<link rel="stylesheet" href="public/themes/creativum-themes.css">
+<link rel="stylesheet" href="public/themes/clayium-themes.css">
 
 
 
@@ -2812,7 +2812,7 @@ button:not(.title-bar-controls button):focus-visible {
 
     try {
         /* The look saved before the rename is still honoured. */
-        var storedTheme = localStorage.getItem("creativum_theme");
+        var storedTheme = (localStorage.getItem("clayium_theme") ?? localStorage.getItem("creativum_theme"));
         if (storedTheme === null) storedTheme = localStorage.getItem("clayium_theme");
         theme = JSON.parse(storedTheme) || "11";
     } catch (error) {
@@ -2985,25 +2985,25 @@ html[data-theme="11"] #modal .menu-button-list button {
 }
 </style>
 
-<!-- Creativum 2023 Chrome-inspired interface refresh -->
-<style id="creativum-2023-interface">
+<!-- Clayium 2023 Chrome-inspired interface refresh -->
+<style id="clayium-2023-interface">
 :root {
-  --creativum-ui-bg: #dce8fb;
-  --creativum-ui-surface: #fff;
-  --creativum-ui-field: #f1f3f4;
-  --creativum-ui-text: #202124;
-  --creativum-ui-muted: #5f6368;
-  --creativum-ui-blue: #1a73e8;
-  --creativum-ui-border: #dadce0;
+  --clayium-ui-bg: #dce8fb;
+  --clayium-ui-surface: #fff;
+  --clayium-ui-field: #f1f3f4;
+  --clayium-ui-text: #202124;
+  --clayium-ui-muted: #5f6368;
+  --clayium-ui-blue: #1a73e8;
+  --clayium-ui-border: #dadce0;
 }
-html, body { background:#fff !important; color:var(--creativum-ui-text); }
+html, body { background:#fff !important; color:var(--clayium-ui-text); }
 #browser { background:#fff !important; border:0 !important; box-shadow:none !important; border-radius:0 !important; }
 #browser > .title-bar {
   position:absolute !important; z-index:20 !important; top:0 !important; right:0 !important;
   width:156px !important; height:38px !important; min-height:38px !important;
   padding:0 7px 0 0 !important; display:flex !important; justify-content:flex-end !important;
   align-items:center !important; border:0 !important; border-radius:0 !important;
-  background:var(--creativum-ui-bg) !important; box-shadow:none !important;
+  background:var(--clayium-ui-bg) !important; box-shadow:none !important;
 }
 #browser > .title-bar .title-bar-text { display:none !important; }
 #browser > .title-bar .title-bar-controls { display:flex !important; align-items:center !important; gap:0 !important; }
@@ -3036,7 +3036,7 @@ html, body { background:#fff !important; color:var(--creativum-ui-text); }
   display:flex !important;
   min-height:42px !important; height:42px !important; padding:7px 160px 0 8px !important;
   gap:5px !important; align-items:flex-end !important; overflow:hidden !important;
-  background:var(--creativum-ui-bg) !important; border:0 !important; box-shadow:none !important;
+  background:var(--clayium-ui-bg) !important; border:0 !important; box-shadow:none !important;
 }
 #tab-list {
   display:flex !important;
@@ -3092,7 +3092,7 @@ html, body { background:#fff !important; color:var(--creativum-ui-text); }
 #address-form {
   height:38px !important; padding:0 12px !important; gap:9px !important;
   border:1px solid transparent !important; border-radius:22px !important;
-  background:var(--creativum-ui-field) !important; box-shadow:none !important;
+  background:var(--clayium-ui-field) !important; box-shadow:none !important;
 }
 #address-form:hover { background:#e9ecef !important; }
 #address-form:focus-within { border-color:transparent !important; background:#fff !important; box-shadow:0 1px 6px #20212430 !important; }
@@ -3330,7 +3330,7 @@ button, input, select { font-family:"Segoe UI",Arial,sans-serif; }
 }
 </style>
 
-<style id="creativum-panel-layout-fix">
+<style id="clayium-panel-layout-fix">
 /* Final responsive panel fixes: keep short panels compact, make long
    panels scroll internally, and keep the panel close button visible. */
 #overlay {
@@ -3493,7 +3493,7 @@ button, input, select { font-family:"Segoe UI",Arial,sans-serif; }
 
 </style>
 
-<style id="creativum-panel-close-controls">
+<style id="clayium-panel-close-controls">
 #panel > .title-bar .title-bar-controls,
 #modal > .title-bar .title-bar-controls {
   display:flex !important;
@@ -3543,8 +3543,8 @@ button, input, select { font-family:"Segoe UI",Arial,sans-serif; }
 }
 </style>
 
-<style id="creativum-windows-panel-caption-controls">
-/* Windows caption-style close button on every Creativum panel/dialog. */
+<style id="clayium-windows-panel-caption-controls">
+/* Windows caption-style close button on every Clayium panel/dialog. */
 #panel > .title-bar,
 #modal > .title-bar {
   position:relative !important;
@@ -3618,8 +3618,8 @@ button, input, select { font-family:"Segoe UI",Arial,sans-serif; }
 }
 </style>
 
-<style id="creativum-exact-windows-x-segoe-ui">
-/* Use Segoe UI consistently in Creativum's browser chrome and panels. */
+<style id="clayium-exact-windows-x-segoe-ui">
+/* Use Segoe UI consistently in Clayium's browser chrome and panels. */
 :root {
   --w7-font-family:"Segoe UI","SegoeUI","Noto Sans",sans-serif !important;
   --w7-font:9pt "Segoe UI","SegoeUI","Noto Sans",sans-serif !important;
@@ -3681,13 +3681,13 @@ html, body, body * {
 }
 </style>
 
-<style id="creativum-cross-platform-segoe-stack">
+<style id="clayium-cross-platform-segoe-stack">
 @font-face{font-family:Selawik;src:url("https://cdn.jsdelivr.net/gh/kiwix/kiwix-desktop@main/resources/fonts/Selawik/selawk.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:Selawik;src:url("https://cdn.jsdelivr.net/gh/kiwix/kiwix-desktop@main/resources/fonts/Selawik/selawkb.ttf") format("truetype");font-style:normal;font-weight:700;font-display:swap}
 @font-face{font-family:Selawik;src:url("https://cdn.jsdelivr.net/gh/kiwix/kiwix-desktop@main/resources/fonts/Selawik/selawkl.ttf") format("truetype");font-style:normal;font-weight:300;font-display:swap}
 @font-face{font-family:Selawik;src:url("https://cdn.jsdelivr.net/gh/kiwix/kiwix-desktop@main/resources/fonts/Selawik/selawksb.ttf") format("truetype");font-style:normal;font-weight:600;font-display:swap}
 </style>
-<style id="creativum-use-7css-font-only">
+<style id="clayium-use-7css-font-only">
 :root {
  --w7-font:9pt "Segoe UI","SegoeUI","Noto Sans",sans-serif !important;
  --w7-font-family:"Segoe UI","SegoeUI","Noto Sans",sans-serif !important;
@@ -3700,8 +3700,8 @@ button,input,select,textarea {
 }
 </style>
 
-<style id="creativum-menu-text-spacing-fix">
-/* Creativum Menu only: give its heading, description and action labels
+<style id="clayium-menu-text-spacing-fix">
+/* Clayium Menu only: give its heading, description and action labels
    enough vertical room so glyphs never collide. */
 #panel:has(.menu-section) > .window-body {
   box-sizing: border-box !important;
@@ -3773,10 +3773,10 @@ button,input,select,textarea {
 
     <div class="title-bar">
         <div class="title-bar-text">
-            <img class="creativum-window-icon"
+            <img class="clayium-window-icon"
                  src="https://i.postimg.cc/CRgv1Nmd/image.png"
-                 alt="Creativum">
-            <span id="window-version">Creativum 163.0.1214.0001</span>
+                 alt="Clayium">
+            <span id="window-version">Clayium 163.0.1214.0001</span>
         </div>
 
         <div class="title-bar-controls">
@@ -3791,7 +3791,7 @@ button,input,select,textarea {
         <!-- TABS -->
 
         <menu role="group" id="tab-menu"
-              aria-label="Creativum tab controls"></menu>
+              aria-label="Clayium tab controls"></menu>
 
         <!-- TOOLBAR -->
 
@@ -4001,7 +4001,7 @@ button,input,select,textarea {
             <!-- OFFLINE NOTICE -->
 
             <div id="offline-bar" hidden role="status">
-                <span>Creativum is offline. Pages that are not loaded yet may not open.</span>
+                <span>Clayium is offline. Pages that are not loaded yet may not open.</span>
                 <button type="button" id="offline-retry">Try again</button>
             </div>
 
@@ -4031,7 +4031,7 @@ button,input,select,textarea {
 
                     <div class="title-bar">
                         <div class="title-bar-text" id="panel-title">
-                            Creativum
+                            Clayium
                         </div>
 
                         <div class="title-bar-controls">
@@ -4053,7 +4053,7 @@ button,input,select,textarea {
 
                     <div class="title-bar">
                         <div class="title-bar-text" id="modal-title">
-                            Creativum
+                            Clayium
                         </div>
 
                         <div class="title-bar-controls">
@@ -4081,31 +4081,31 @@ button,input,select,textarea {
             <button type="button" id="zoom-in" title="Zoom in (Ctrl++)" aria-label="Zoom in">+</button>
         </div>
 
-        <p class="status-bar-field" id="status-version">Creativum 163.0.1214.0001</p>
+        <p class="status-bar-field" id="status-version">Clayium 163.0.1214.0001</p>
 
         <p class="status-bar-field" id="status-clock" hidden></p>
     </div>
 
 </div>
 
-<button id="minimized" hidden>◈ Restore Creativum</button>
+<button id="minimized" hidden>◈ Restore Clayium</button>
 
 <!-- TAB MENU (right-click a tab) -->
 
 <ul class="context-menu" id="context-menu" role="menu" hidden></ul>
 
-<!-- CLOSED SCREEN: Creativum is "shut down". A dark screen in the style
-     of the chosen look (creativum-themes.css) with the one button that
+<!-- CLOSED SCREEN: Clayium is "shut down". A dark screen in the style
+     of the chosen look (clayium-themes.css) with the one button that
      matters. -->
 
 <div id="closed-screen" hidden>
     <div class="closed-inner">
         <img class="closed-icon"
              src="https://i.postimg.cc/CRgv1Nmd/image.png"
-             alt="Creativum">
+             alt="Clayium">
 
-        <p class="closed-kicker" id="closed-version">Creativum 163.0.1214.0001</p>
-        <h2 class="closed-title">Creativum is closed.</h2>
+        <p class="closed-kicker" id="closed-version">Clayium 163.0.1214.0001</p>
+        <h2 class="closed-title">Clayium is closed.</h2>
         <p class="closed-text" id="closed-text">It's now safe to turn off your computer.</p>
 
         <div class="closed-progress" aria-hidden="true">
@@ -4114,7 +4114,7 @@ button,input,select,textarea {
 
         <div class="closed-spinner" aria-hidden="true"></div>
 
-        <button class="default" id="reopen-browser">Reopen Creativum</button>
+        <button class="default" id="reopen-browser">Reopen Clayium</button>
     </div>
 </div>
 
@@ -4141,10 +4141,10 @@ const BROWSER_VERSION = "163.0.1214.0001";
    the window, the pages and the status bar only ever say the version. */
 
 const CODENAME = "Bifrost";
-const BROWSER_NAME = "Creativum " + BROWSER_VERSION;
+const BROWSER_NAME = "Clayium " + BROWSER_VERSION;
 
 /* The places in the page that name the version are written from here
-   when Creativum starts, so none of them can fall behind it. The page
+   when Clayium starts, so none of them can fall behind it. The page
    carries the current version too, for the first paint. */
 
 document.title = BROWSER_NAME;
@@ -4221,7 +4221,7 @@ function currentEngine() {
 
 /* The page the Home button and a new tab open: the page of the
    current search engine. The engine is chosen on
-   creativum://search-engine, and there is no other homepage. */
+   clayium://search-engine, and there is no other homepage. */
 
 function homepageURL() {
     return currentEngine().home;
@@ -4240,26 +4240,26 @@ const GLOBE =
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#7199bb"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20" stroke="white" fill="none"/></svg>'
 );
 
-const CREATIVUM_ICON = "https://i.postimg.cc/CRgv1Nmd/image.png";
+const CLAYIUM_ICON = "https://i.postimg.cc/CRgv1Nmd/image.png";
 
-const CREATIVUM_REPOSITORY = "https://github.com/the-creative-master/Creativum";
+const CLAYIUM_REPOSITORY = "https://github.com/the-creative-master/Clayium";
 
-/* Pages drawn by Creativum (experiments, error pages) quote this token in
-   their messages, so webpages shown in a frame cannot trigger Creativum
+/* Pages drawn by Clayium (experiments, error pages) quote this token in
+   their messages, so webpages shown in a frame cannot trigger Clayium
    actions such as relaunching or changing experiments. */
 
 const PAGE_TOKEN = Math.random().toString(36).slice(2)
     + Math.random().toString(36).slice(2);
 
 /* Wisp: websites are fetched through a Wisp server and drawn inside
-   Creativum, so websites that refuse to be embedded still work. TLS is
+   Clayium, so websites that refuse to be embedded still work. TLS is
    provided by epoxy-tls, loaded on demand. */
 
 const DEFAULT_WISP_URL = "wss://anura.pro";
 
 const WISP_TIMEOUT = 25000;
 
-/* epoxy-tls ships with Creativum so no CDN is needed; the copies on
+/* epoxy-tls ships with Clayium so no CDN is needed; the copies on
    npm's CDNs are only used when the page is opened from disk, where
    modules cannot be loaded from the file system. */
 
@@ -4271,9 +4271,9 @@ const WISP_MODULES = [
 
 const WISP_TEST_URL = "https://example.com/";
 
-/* Scramjet runtime paths follow Creativum’s GitHub Pages project root. */
-const CREATIVUM_BASE_PATH = new URL(".", location.href).pathname;
-const SCRAMJET_ASSET_PATH = CREATIVUM_BASE_PATH + "public/scramjet/";
+/* Scramjet runtime paths follow Clayium’s GitHub Pages project root. */
+const CLAYIUM_BASE_PATH = new URL(".", location.href).pathname;
+const SCRAMJET_ASSET_PATH = CLAYIUM_BASE_PATH + "public/scramjet/";
 let scramjetControllerPromise = null;
 
 let tabs = [];
@@ -4351,7 +4351,7 @@ function migrateLegacyStorage() {
     let moved = 0;
     for (const key of keys) {
         const from = "clayium_" + key;
-        const to = "creativum_" + key;
+        const to = "clayium_" + key;
         try {
             if (localStorage.getItem(to) === null && localStorage.getItem(from) !== null) {
                 localStorage.setItem(to, localStorage.getItem(from));
@@ -4362,8 +4362,8 @@ function migrateLegacyStorage() {
         }
     }
     try {
-        if (sessionStorage.getItem("creativum_session") === null && sessionStorage.getItem("clayium_session") !== null) {
-            sessionStorage.setItem("creativum_session", sessionStorage.getItem("clayium_session"));
+        if (sessionStorage.getItem("clayium_session") === null && sessionStorage.getItem("clayium_session") !== null) {
+            sessionStorage.setItem("clayium_session", sessionStorage.getItem("clayium_session"));
             moved++;
         }
     } catch (error) {}
@@ -4379,23 +4379,23 @@ let account = null;
 let accountToken = null;
 let lastSyncAt = 0;
 try {
-    accountToken = localStorage.getItem("creativum_account_token");
+    accountToken = localStorage.getItem("clayium_account_token");
 } catch (error) {
     // Storage may be unavailable.
 }
 const ACCOUNT_SERVER = { url: "", configured: false };
-const SYNC_KEYS = ["creativum_settings", "creativum_flags", "creativum_theme", "creativum_bookmarks",
-    "creativum_history", "creativum_notes", "creativum_todo", "creativum_dark_sites"];
+const SYNC_KEYS = ["clayium_settings", "clayium_flags", "clayium_theme", "clayium_bookmarks",
+    "clayium_history", "clayium_notes", "clayium_todo", "clayium_dark_sites"];
 
-let historyData = load("creativum_history", []);
-let bookmarks = load("creativum_bookmarks", []);
-let downloads = load("creativum_downloads", []);
+let historyData = load("clayium_history", []);
+let bookmarks = load("clayium_bookmarks", []);
+let downloads = load("clayium_downloads", []);
 
-/* The best result of the game (creativum://pig). The game asks for its
+/* The best result of the game (clayium://pig). The game asks for its
    best when it opens and reports a new one. Results of the games that
    earlier versions had may still be stored; they are left alone. */
 
-let scores = load("creativum_scores", {});
+let scores = load("clayium_scores", {});
 
 if (!scores || typeof scores !== "object") {
     scores = {};
@@ -4414,13 +4414,13 @@ function recordScore(game, value) {
 
     scores[game] = number;
 
-    save("creativum_scores", scores);
+    save("clayium_scores", scores);
 }
 
 let settings = {
     engine: DEFAULT_ENGINE,
     wispURL: DEFAULT_WISP_URL,
-    ...load("creativum_settings", {})
+    ...load("clayium_settings", {})
 };
 
 /* An engine an older version stored (Bing as its default, Google,
@@ -4433,7 +4433,7 @@ if (!ENGINES.some(engine => engine.id === settings.engine)) {
 const iconCache = new Map();
 
 /* THEMES: the version of Windows the window is drawn as. The chrome
-   itself comes from public/themes (98.css, xp.css, 7.css or Creativum's
+   itself comes from public/themes (98.css, xp.css, 7.css or Clayium's
    modern.css for 8, 10 and 11); the list in <head> must stay in step
    with this one so the right stylesheet is chosen before the first
    paint. */
@@ -4487,7 +4487,7 @@ const THEMES = [
         id: "8",
         name: "Windows 8",
         base: "public/themes/modern.css",
-        css: "Creativum",
+        css: "Clayium",
         title: "#ffffff",
         text: "#000000",
         body: "#ffffff",
@@ -4498,7 +4498,7 @@ const THEMES = [
         id: "10",
         name: "Windows 10",
         base: "public/themes/modern.css",
-        css: "Creativum",
+        css: "Clayium",
         title: "#ffffff",
         text: "#000000",
         body: "#ffffff",
@@ -4509,7 +4509,7 @@ const THEMES = [
         id: "11",
         name: "Windows 11",
         base: "public/themes/modern.css",
-        css: "Creativum",
+        css: "Clayium",
         title: "linear-gradient(180deg, #f4f6fa, #e9edf4)",
         text: "#1a1a1a",
         body: "#f3f3f3",
@@ -4518,7 +4518,7 @@ const THEMES = [
     }
 ];
 
-const THEME_KEY = "creativum_theme";
+const THEME_KEY = "clayium_theme";
 
 function themeById(id) {
     return THEMES.find(theme => theme.id === id)
@@ -4555,13 +4555,13 @@ function applyTheme(id) {
     save(THEME_KEY, theme.id);
 
     tabs.forEach(tab => {
-        if (tab.url === "creativum://themes" && tab.frame) {
+        if (tab.url === "clayium://themes" && tab.frame) {
             tab.frame.contentWindow.postMessage({
-                creativum: true,
+                clayium: true,
                 type: "theme-changed",
                 theme: theme.id
             }, "*");
-        } else if (tab.url === "creativum://pig" && tab.frame && tab.frame.srcdoc) {
+        } else if (tab.url === "clayium://pig" && tab.frame && tab.frame.srcdoc) {
             /* The game is drawn in the colours of the look, so it is
                drawn again when the look changes. */
 
@@ -4587,7 +4587,7 @@ function save(key, value) {
     try {
         localStorage.setItem(key, JSON.stringify(value));
 
-        if (key === "creativum_history") updateAddressSuggestions();
+        if (key === "clayium_history") updateAddressSuggestions();
 
         if (account && SYNC_KEYS.indexOf(key) !== -1) scheduleSync();
 
@@ -4598,7 +4598,7 @@ function save(key, value) {
     }
 }
 
-/* EXPERIMENTAL FLAGS (creativum://flags) */
+/* EXPERIMENTAL FLAGS (clayium://flags) */
 
 const FLAG_CATEGORIES = [
     ["startup", "Startup"],
@@ -4611,34 +4611,34 @@ const FLAG_CATEGORIES = [
 /* Every experiment below works in this build. Each one is wired to a
    real behaviour somewhere in this script; nothing here is a
    placeholder. A choice takes effect at once; the few marked restart
-   are read when Creativum starts, so they wait for the next refresh or
+   are read when Clayium starts, so they wait for the next refresh or
    relaunch. */
 
 const FLAGS = [
     {
-        id: "creativum-session-restore",
+        id: "clayium-session-restore",
         category: "startup",
         name: "Restore tabs after relaunch",
         description:
-            "Reopen the tabs that were open when Creativum was " +
+            "Reopen the tabs that were open when Clayium was " +
             "relaunched, for example after changing experiments.",
         enabled: true,
         restart: true
     },
     {
-        id: "creativum-persistent-session",
+        id: "clayium-persistent-session",
         category: "startup",
         name: "Reopen the tabs from last time",
         description:
             "Save the open tabs whenever the page is reloaded or left, " +
-            "and reopen them the next time Creativum starts in the same " +
+            "and reopen them the next time Clayium starts in the same " +
             "browser tab, not only after a relaunch from the " +
             "experiments page.",
         enabled: false,
         restart: true
     },
     {
-        id: "creativum-blank-new-tab",
+        id: "clayium-blank-new-tab",
         category: "startup",
         name: "Open a blank New Tab page",
         description:
@@ -4647,7 +4647,7 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-compact-tabs",
+        id: "clayium-compact-tabs",
         category: "tabs",
         name: "Compact tabs",
         description:
@@ -4655,7 +4655,7 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-mru-tabs",
+        id: "clayium-mru-tabs",
         category: "tabs",
         name: "Ctrl+Tab returns to the previous tab",
         description:
@@ -4665,7 +4665,7 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-middle-click-close",
+        id: "clayium-middle-click-close",
         category: "tabs",
         name: "Close tabs with a middle-click",
         description:
@@ -4673,7 +4673,7 @@ const FLAGS = [
         enabled: true
     },
     {
-        id: "creativum-incognito-tabs",
+        id: "clayium-incognito-tabs",
         category: "tabs",
         name: "Open new tabs in Incognito",
         description:
@@ -4682,25 +4682,25 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-no-history",
+        id: "clayium-no-history",
         category: "privacy",
         name: "Do not save browsing history",
         description:
-            "Creativum keeps no local browsing history in normal tabs " +
+            "Clayium keeps no local browsing history in normal tabs " +
             "either; the History panel stays empty.",
         enabled: false
     },
     {
-        id: "creativum-keep-incognito",
+        id: "clayium-keep-incognito",
         category: "privacy",
-        name: "Keep Incognito tabs when Creativum is closed",
+        name: "Keep Incognito tabs when Clayium is closed",
         description:
             "Incognito tabs stay open when the window is closed and " +
-            "are still there when Creativum is reopened.",
+            "are still there when Clayium is reopened.",
         enabled: false
     },
     {
-        id: "creativum-private-search",
+        id: "clayium-private-search",
         category: "privacy",
         name: "Search with DuckDuckGo in Incognito tabs",
         description:
@@ -4710,7 +4710,7 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-https-only",
+        id: "clayium-https-only",
         category: "privacy",
         name: "Always use HTTPS",
         description:
@@ -4719,16 +4719,16 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-no-favicon-service",
+        id: "clayium-no-favicon-service",
         category: "privacy",
         name: "Do not use Google's favicon service",
         description:
             "Site icons are requested from the website itself only; " +
-            "Creativum never asks Google's favicon service for them.",
+            "Clayium never asks Google's favicon service for them.",
         enabled: false
     },
     {
-        id: "creativum-address-suggestions",
+        id: "clayium-address-suggestions",
         category: "privacy",
         name: "Show suggestions in the address bar",
         description:
@@ -4737,7 +4737,7 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-hide-bookmarks-bar",
+        id: "clayium-hide-bookmarks-bar",
         category: "appearance",
         name: "Hide the bookmarks bar",
         description:
@@ -4746,7 +4746,7 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-hide-incognito-notice",
+        id: "clayium-hide-incognito-notice",
         category: "appearance",
         name: "Hide the Incognito notice",
         description:
@@ -4755,7 +4755,7 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-active-tab-close",
+        id: "clayium-active-tab-close",
         category: "appearance",
         name: "Show the close button on the active tab only",
         description:
@@ -4764,7 +4764,7 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-zoom-memory",
+        id: "clayium-zoom-memory",
         category: "tabs",
         name: "Remember the zoom level of each website",
         description:
@@ -4773,7 +4773,7 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-search-new-tab",
+        id: "clayium-search-new-tab",
         category: "tabs",
         name: "Open address bar searches in a new tab",
         description:
@@ -4783,7 +4783,7 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-clock",
+        id: "clayium-clock",
         category: "appearance",
         name: "Show the time in the status bar",
         description:
@@ -4792,7 +4792,7 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-hide-zoom",
+        id: "clayium-hide-zoom",
         category: "appearance",
         name: "Hide the zoom buttons",
         description:
@@ -4801,7 +4801,7 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-tabs-below",
+        id: "clayium-tabs-below",
         category: "appearance",
         name: "Show the tabs below the page",
         description:
@@ -4810,7 +4810,7 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-vertical-tabs",
+        id: "clayium-vertical-tabs",
         category: "appearance",
         name: "Show the tabs in a column on the left",
         description:
@@ -4820,17 +4820,17 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-sleep-background",
+        id: "clayium-sleep-background",
         category: "tabs",
         name: "Put background tabs to sleep",
         description:
             "A tab that has not been looked at for 30 minutes is put to " +
             "sleep to free memory, and loads again when you switch to it. " +
-            "Pinned tabs and Creativum pages stay awake.",
+            "Pinned tabs and Clayium pages stay awake.",
         enabled: true
     },
     {
-        id: "creativum-clock-seconds",
+        id: "clayium-clock-seconds",
         category: "appearance",
         name: "Show seconds in the clock",
         description:
@@ -4839,7 +4839,7 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-focus-address",
+        id: "clayium-focus-address",
         category: "tabs",
         name: "Put the cursor in the address bar of a new tab",
         description:
@@ -4848,7 +4848,7 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-tab-search-button",
+        id: "clayium-tab-search-button",
         category: "appearance",
         name: "Show the search-tabs button in the tab strip",
         description:
@@ -4858,7 +4858,7 @@ const FLAGS = [
         enabled: true
     },
     {
-        id: "creativum-bookmarks-new-tab",
+        id: "clayium-bookmarks-new-tab",
         category: "tabs",
         name: "Open the bookmarks bar in a new tab",
         description:
@@ -4867,11 +4867,11 @@ const FLAGS = [
         enabled: false
     },
     {
-        id: "creativum-keyboard-capture",
+        id: "clayium-keyboard-capture",
         category: "desktop",
         name: "Capture the keyboard in full screen",
         description:
-            "In full screen, Creativum receives every key, even the ones " +
+            "In full screen, Clayium receives every key, even the ones " +
             "the browser keeps for itself (Ctrl+T, Ctrl+W, Ctrl+Shift+T, " +
             "Ctrl+L, F11), so all of its shortcuts work there. Chrome and " +
             "Edge; other browsers ignore it.",
@@ -4879,7 +4879,7 @@ const FLAGS = [
     }
 ];
 
-let flagOverrides = load("creativum_flags", {});
+let flagOverrides = load("clayium_flags", {});
 
 if (!flagOverrides || typeof flagOverrides !== "object") {
     flagOverrides = {};
@@ -4887,13 +4887,13 @@ if (!flagOverrides || typeof flagOverrides !== "object") {
 
 /* A choice takes effect at once: the set of experiments in use is
    worked out again whenever a choice changes, and the interface
-   follows. The few marked restart are read when Creativum starts, so
+   follows. The few marked restart are read when Clayium starts, so
    they wait for the next refresh or relaunch. flagsPendingRestart
-   says that one of them has changed since Creativum started, and the
+   says that one of them has changed since Clayium started, and the
    experiments page shows its notice while it does. It lives in this
    script only: a refresh or a relaunch starts the script again, the
    choice is applied by that start, and the notice is gone. That is
-   how Creativum knows it was refreshed. */
+   how Clayium knows it was refreshed. */
 
 let flagsPendingRestart = false;
 
@@ -4928,7 +4928,7 @@ function setFlagOverride(id, value) {
         delete flagOverrides[id];
     }
 
-    save("creativum_flags", flagOverrides);
+    save("clayium_flags", flagOverrides);
 
     if (flag.restart) noteFlagsRestart();
 
@@ -4942,7 +4942,7 @@ function resetFlagOverrides() {
 
     flagOverrides = {};
 
-    save("creativum_flags", flagOverrides);
+    save("clayium_flags", flagOverrides);
 
     applyFlags();
 }
@@ -4970,32 +4970,32 @@ function applyFlags() {
 function applyFlagUI() {
     document.documentElement.classList.toggle(
         "compact-tabs",
-        flagEnabled("creativum-compact-tabs")
+        flagEnabled("clayium-compact-tabs")
     );
 
     document.documentElement.classList.toggle(
         "show-close-on-active",
-        flagEnabled("creativum-active-tab-close")
+        flagEnabled("clayium-active-tab-close")
     );
 
     document.documentElement.classList.toggle(
         "hide-zoom",
-        flagEnabled("creativum-hide-zoom")
+        flagEnabled("clayium-hide-zoom")
     );
 
     document.documentElement.classList.toggle(
         "tabs-below",
-        flagEnabled("creativum-tabs-below")
+        flagEnabled("clayium-tabs-below")
     );
 
     document.documentElement.classList.toggle(
         "vertical-tabs",
-        flagEnabled("creativum-vertical-tabs")
+        flagEnabled("clayium-vertical-tabs")
     );
 
     applyClockFlag();
 
-    if (flagEnabled("creativum-address-suggestions")) {
+    if (flagEnabled("clayium-address-suggestions")) {
         $("address").setAttribute("list", "address-suggestions");
     } else {
         $("address").removeAttribute("list");
@@ -5006,7 +5006,7 @@ function applyFlagUI() {
     applyKeyboardLock();
 }
 
-/* The clock in the status bar (creativum://flags). */
+/* The clock in the status bar (clayium://flags). */
 
 let clockTimer = null;
 let clockInterval = 0;
@@ -5017,7 +5017,7 @@ function updateClock() {
     $("status-clock").textContent =
         String(now.getHours()).padStart(2, "0") + ":"
         + String(now.getMinutes()).padStart(2, "0")
-        + (flagEnabled("creativum-clock-seconds")
+        + (flagEnabled("clayium-clock-seconds")
             ? ":" + String(now.getSeconds()).padStart(2, "0")
             : "");
 
@@ -5026,11 +5026,11 @@ function updateClock() {
 }
 
 function applyClockFlag() {
-    const on = flagEnabled("creativum-clock");
+    const on = flagEnabled("clayium-clock");
 
     $("status-clock").hidden = !on;
 
-    const interval = flagEnabled("creativum-clock-seconds") ? 1000 : 10000;
+    const interval = flagEnabled("clayium-clock-seconds") ? 1000 : 10000;
 
     if (on && (clockTimer === null || clockInterval !== interval)) {
         if (clockTimer !== null) clearInterval(clockTimer);
@@ -5123,29 +5123,29 @@ function validWispURL(value) {
     }
 }
 
-/* CREATIVUM INTERNAL PAGES */
+/* CLAYIUM INTERNAL PAGES */
 
 function internalURL(value) {
     /* Addresses from before the rename (clayium://...) still open the
        same pages, and the page that carried the old name has a new one. */
-    const match = /^(?:creativum|clayium|about):(?:\/\/)?([a-z0-9._-]*)\/?$/i
+    const match = /^(?:clayium|clayium|about):(?:\/\/)?([a-z0-9._-]*)\/?$/i
         .exec(String(value || "").trim());
 
     if (!match || !match[1]) return null;
 
-    const LEGACY_PAGES = { "clayium-urls": "creativum-urls" };
+    const LEGACY_PAGES = { "clayium-urls": "clayium-urls" };
 
     const page = LEGACY_PAGES[match[1].toLowerCase()] || match[1].toLowerCase();
 
-    return "creativum://" + page;
+    return "clayium://" + page;
 }
 
 function isInternalURL(url) {
-    return String(url || "").startsWith("creativum://");
+    return String(url || "").startsWith("clayium://");
 }
 
 function internalPageName(url) {
-    return String(url || "").replace(/^creativum:\/\//i, "");
+    return String(url || "").replace(/^clayium:\/\//i, "");
 }
 
 /* BOOKMARK DEDUPLICATION */
@@ -5203,7 +5203,7 @@ function dedupeBookmarks(items) {
 }
 
 bookmarks = dedupeBookmarks(bookmarks);
-save("creativum_bookmarks", bookmarks);
+save("clayium_bookmarks", bookmarks);
 
 /* FAVICON DETECTOR */
 
@@ -5239,7 +5239,7 @@ function iconForURL(url) {
 
         /* Without the favicon service, ask the website itself. */
 
-        return flagEnabled("creativum-no-favicon-service")
+        return flagEnabled("clayium-no-favicon-service")
             ? origin + "/favicon.ico"
             : fallbackFavicon(url);
     } catch {
@@ -5347,7 +5347,7 @@ async function detectSiteIcon(tab, url) {
             url: found,
             status: "Site icon detected"
         });
-    } else if (flagEnabled("creativum-no-favicon-service")) {
+    } else if (flagEnabled("clayium-no-favicon-service")) {
         tab.favicon = GLOBE;
         tab.iconStatus = "No site icon found";
 
@@ -5387,7 +5387,7 @@ function updateIncognitoUI() {
     const privateMode = isIncognitoTab(tab);
 
     $("incognito-indicator").hidden = !privateMode
-        || flagEnabled("creativum-hide-incognito-notice");
+        || flagEnabled("clayium-hide-incognito-notice");
 
     $("incognito-button").classList.toggle(
         "active",
@@ -5399,7 +5399,7 @@ function updateIncognitoUI() {
         : "Open a new Incognito tab";
 
     $("private-indicator-text").textContent =
-        "Incognito mode is active. Creativum will not save this tab's visits to its local browsing history. Websites and your network may still observe your activity.";
+        "Incognito mode is active. Clayium will not save this tab's visits to its local browsing history. Websites and your network may still observe your activity.";
 }
 
 function createIncognitoTab() {
@@ -5483,7 +5483,7 @@ function toggleBookmark() {
     }
 
     if (isInternalURL(tab.url)) {
-        setStatus("Creativum pages cannot be bookmarked.");
+        setStatus("Clayium pages cannot be bookmarked.");
         return;
     }
 
@@ -5496,7 +5496,7 @@ function toggleBookmark() {
     if (existing !== -1) {
         bookmarks.splice(existing, 1);
 
-        save("creativum_bookmarks", bookmarks);
+        save("clayium_bookmarks", bookmarks);
         renderBookmarks();
         refreshBookmarkStar();
 
@@ -5511,7 +5511,7 @@ function toggleBookmark() {
 
     bookmarks = dedupeBookmarks(bookmarks);
 
-    save("creativum_bookmarks", bookmarks);
+    save("clayium_bookmarks", bookmarks);
     renderBookmarks();
     refreshBookmarkStar();
 
@@ -5536,7 +5536,7 @@ function resolveURL(input, tab = activeTab()) {
        addresses on this computer, which rarely have a certificate. */
 
     if (
-        flagEnabled("creativum-https-only")
+        flagEnabled("clayium-https-only")
         && /^http:\/\/(?!localhost|127\.)([\w.-]+)(?::\d+)?(?:[/?#]|$)/i.test(value)
     ) {
         value = "https://" + value.slice(7);
@@ -5556,7 +5556,7 @@ function resolveURL(input, tab = activeTab()) {
     /* Incognito tabs may use their own search engine. */
 
     const engine = tab && tab.isIncognito
-        && flagEnabled("creativum-private-search")
+        && flagEnabled("clayium-private-search")
         ? engineById("DuckDuckGo")
         : currentEngine();
 
@@ -5604,11 +5604,11 @@ function googleFrameURL(url) {
 function fallbackTitle(url) {
     if (isInternalURL(url)) {
         const names = Object.assign(
-            {flags: "Experiments", wisp: "Wisp", "creativum-urls": "Creativum URLs"},
+            {flags: "Experiments", wisp: "Wisp", "clayium-urls": "Clayium URLs"},
             Object.fromEntries(Object.entries(INTERNAL_PAGES).map(([id, page]) => [id, page[0]]))
         );
 
-        return names[internalPageName(url)] || "Creativum";
+        return names[internalPageName(url)] || "Clayium";
     }
 
     try {
@@ -5674,8 +5674,8 @@ function createFrame(tab) {
 
     frame.className = "webpage";
     frame.title = tab.isIncognito
-        ? "Creativum Incognito webpage"
-        : "Creativum webpage";
+        ? "Clayium Incognito webpage"
+        : "Clayium webpage";
 
     frame.referrerPolicy = "strict-origin-when-cross-origin";
 
@@ -5702,18 +5702,18 @@ function createFrame(tab) {
    when that experiment is on. */
 
 function newTabStart() {
-    /* When a Creativum-owned page is active, keep the new tab inside
-       Creativum instead of sending the fresh tab straight through
+    /* When a Clayium-owned page is active, keep the new tab inside
+       Clayium instead of sending the fresh tab straight through
        Scramjet to the external homepage. This avoids a blank page
        while an internal page is the current tab. */
     const current = activeTab();
 
     if (current && isInternalURL(current.url)) {
-        return "creativum://newtab";
+        return "clayium://newtab";
     }
 
-    return flagEnabled("creativum-blank-new-tab")
-        ? "creativum://newtab"
+    return flagEnabled("clayium-blank-new-tab")
+        ? "clayium://newtab"
         : homepageURL();
 }
 
@@ -5726,7 +5726,7 @@ function createTab(
        or an Incognito tab always gets what it asked for. */
 
     const incognito = options.incognito === undefined
-        ? flagEnabled("creativum-incognito-tabs")
+        ? flagEnabled("clayium-incognito-tabs")
         : options.incognito === true;
 
     const tab = {
@@ -5776,7 +5776,7 @@ function createTab(
     /* The address bar takes the cursor unless the New Tab page has
        its own box for typing. */
 
-    if (flagEnabled("creativum-focus-address") && !flagEnabled("creativum-blank-new-tab")) {
+    if (flagEnabled("clayium-focus-address") && !flagEnabled("clayium-blank-new-tab")) {
         $("address").focus();
     }
 
@@ -5974,7 +5974,7 @@ function renderTabs() {
 
             event.preventDefault();
 
-            if (flagEnabled("creativum-middle-click-close")) {
+            if (flagEnabled("clayium-middle-click-close")) {
                 closeTab(tab.id);
             }
         });
@@ -6154,7 +6154,7 @@ function closeTab(id) {
 let closedTabs = [];
 
 function rememberClosedTab(tab, index) {
-    if (tab.url === "creativum://newtab") return;
+    if (tab.url === "clayium://newtab") return;
 
     closedTabs.push({
         url: tab.url,
@@ -6385,7 +6385,7 @@ const ZOOM_LEVELS = [
     1.1, 1.25, 1.5, 1.75, 2, 2.5, 3, 4, 5
 ];
 
-const ZOOM_KEY = "creativum_zoom";
+const ZOOM_KEY = "clayium_zoom";
 
 let zoomMemory = load(ZOOM_KEY, {});
 
@@ -6414,7 +6414,7 @@ function setZoom(tab, zoom, remember = true) {
 
     if (activeId === tab.id) updateZoomUI();
 
-    if (remember && flagEnabled("creativum-zoom-memory") && validWebURL(tab.url)) {
+    if (remember && flagEnabled("clayium-zoom-memory") && validWebURL(tab.url)) {
         try {
             const origin = new URL(tab.url).origin;
 
@@ -6517,7 +6517,7 @@ function navigate(input, replace = false, selectedTab = null) {
 
     /* A website's remembered zoom, when the experiment is on. */
 
-    tab.zoom = flagEnabled("creativum-zoom-memory")
+    tab.zoom = flagEnabled("clayium-zoom-memory")
         ? zoomMemory[new URL(url).origin] || 1
         : 1;
 
@@ -6545,7 +6545,7 @@ function navigate(input, replace = false, selectedTab = null) {
     /* Incognito tabs are never recorded; with the experiment on,
        normal tabs are not recorded either. */
 
-    const recording = !tab.isIncognito && !flagEnabled("creativum-no-history");
+    const recording = !tab.isIncognito && !flagEnabled("clayium-no-history");
 
     if (!replace && recording) {
         historyData.unshift({
@@ -6557,7 +6557,7 @@ function navigate(input, replace = false, selectedTab = null) {
 
         historyData = historyData.slice(0, 1000);
 
-        save("creativum_history", historyData);
+        save("clayium_history", historyData);
     }
 }
 
@@ -6628,7 +6628,7 @@ $("address-form").addEventListener("submit", event => {
        typed opens in a tab of its own. A tab that has only been used
        for its first page still takes the search itself. */
 
-    if (flagEnabled("creativum-search-new-tab") && tab && tab.navigation.length > 1) {
+    if (flagEnabled("clayium-search-new-tab") && tab && tab.navigation.length > 1) {
         createTab(input);
     } else {
         navigate(input);
@@ -6654,7 +6654,7 @@ $("address").addEventListener("keydown", event => {
 function renderBookmarks() {
     const bar = $("bookmark-bar");
 
-    bar.hidden = flagEnabled("creativum-hide-bookmarks-bar");
+    bar.hidden = flagEnabled("clayium-hide-bookmarks-bar");
 
     bar.innerHTML = "";
 
@@ -6693,7 +6693,7 @@ function renderBookmarks() {
         button.append(image, label);
         button.title = item.url;
         button.onclick = () => {
-            if (flagEnabled("creativum-bookmarks-new-tab")) createTab(item.url);
+            if (flagEnabled("clayium-bookmarks-new-tab")) createTab(item.url);
             else navigate(item.url);
         };
 
@@ -6737,7 +6737,7 @@ function addBookmark(url, title, folder = "") {
 
     bookmarks = dedupeBookmarks(bookmarks);
 
-    save("creativum_bookmarks", bookmarks);
+    save("clayium_bookmarks", bookmarks);
 
     renderBookmarks();
     refreshBookmarkStar();
@@ -6752,7 +6752,7 @@ function removeBookmark(url) {
         item => bookmarkKey(item.url) !== key
     );
 
-    save("creativum_bookmarks", bookmarks);
+    save("clayium_bookmarks", bookmarks);
 
     renderBookmarks();
     refreshBookmarkStar();
@@ -6883,7 +6883,7 @@ async function importBookmarksFile(file) {
 
     bookmarks = dedupeBookmarks([...fresh, ...bookmarks]);
 
-    save("creativum_bookmarks", bookmarks);
+    save("clayium_bookmarks", bookmarks);
 
     renderBookmarks();
     refreshBookmarkStar();
@@ -6995,7 +6995,7 @@ $("history-file").addEventListener("change", async event => {
 
         historyData = [...imported, ...historyData].slice(0, 1000);
 
-        save("creativum_history", historyData);
+        save("clayium_history", historyData);
 
         setStatus("Imported " + imported.length + " history entries.");
 
@@ -7037,7 +7037,7 @@ function downloadFile(filename, contents, type) {
 
         downloads = downloads.slice(0, 100);
 
-        save("creativum_downloads", downloads);
+        save("clayium_downloads", downloads);
     }
 
     setStatus("Exported: " + filename);
@@ -7058,14 +7058,14 @@ function exportBookmarksHTML() {
 
     const html = `<!DOCTYPE NETSCAPE-Bookmark-file-1>
 <META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">
-<TITLE>Creativum Bookmarks</TITLE>
-<H1>Creativum Bookmarks</H1>
+<TITLE>Clayium Bookmarks</TITLE>
+<H1>Clayium Bookmarks</H1>
 <DL><p>
 ${links}
 </DL><p>`;
 
     downloadFile(
-        "creativum-bookmarks.html",
+        "clayium-bookmarks.html",
         html,
         "text/html;charset=utf-8"
     );
@@ -7086,7 +7086,7 @@ function showBookmarksPanel() {
     ).join("");
 
     openPanel(
-        "Creativum - Bookmarks",
+        "Clayium - Bookmarks",
         `<h3 class="panel-heading">Bookmarks</h3>
 
          <p class="panel-description">
@@ -7114,7 +7114,7 @@ function showBookmarksPanel() {
         () => $("bookmark-file").click();
 
     $("export-bookmarks").onclick =
-        () => exportJSON("creativum-bookmarks.json", bookmarks);
+        () => exportJSON("clayium-bookmarks.json", bookmarks);
 
     $("export-bookmarks-html").onclick =
         exportBookmarksHTML;
@@ -7172,7 +7172,7 @@ function showHistoryPanel() {
     ).join("");
 
     openPanel(
-        "Creativum - History",
+        "Clayium - History",
         `<h3 class="panel-heading">Browsing History</h3>
 
          <p class="panel-description">
@@ -7200,11 +7200,11 @@ function showHistoryPanel() {
         () => $("history-file").click();
 
     $("export-history").onclick =
-        () => exportJSON("creativum-history.json", historyData);
+        () => exportJSON("clayium-history.json", historyData);
 
     $("clear-history").onclick = () => {
         historyData = [];
-        save("creativum_history", []);
+        save("clayium_history", []);
         showHistoryPanel();
         setStatus("History cleared.");
     };
@@ -7239,7 +7239,7 @@ function showHistoryPanel() {
         button.onclick = () => {
             historyData.splice(Number(button.dataset.removeHistory), 1);
 
-            save("creativum_history", historyData);
+            save("clayium_history", historyData);
 
             showHistoryPanel();
         };
@@ -7261,11 +7261,11 @@ $("downloads-button").onclick = () => {
     `).join("");
 
     openPanel(
-        "Creativum - Downloads",
+        "Clayium - Downloads",
         `<h3 class="panel-heading">Downloads</h3>
 
          <p class="panel-description">
-            Creativum exports and files created by its interface.
+            Clayium exports and files created by its interface.
             Webpage downloads are handled by the host browser.
          </p>
 
@@ -7281,22 +7281,22 @@ $("downloads-button").onclick = () => {
     );
 
     $("download-bookmarks").onclick =
-        () => exportJSON("creativum-bookmarks.json", bookmarks);
+        () => exportJSON("clayium-bookmarks.json", bookmarks);
 
     $("download-history").onclick =
-        () => exportJSON("creativum-history.json", historyData);
+        () => exportJSON("clayium-history.json", historyData);
 };
 
 /* SETTINGS */
 
 function showSettings() {
     openPanel(
-        "Creativum - Settings",
+        "Clayium - Settings",
         `<form id="settings-form" autocomplete="off">
          <h3 class="panel-heading">Settings</h3>
 
          <p class="panel-description">
-            Configure your Creativum browser.
+            Configure your Clayium browser.
          </p>
 
          <nav id="settings-nav" aria-label="Settings categories" role="tablist">
@@ -7371,10 +7371,10 @@ function showSettings() {
             <h4>Experiments</h4>
 
             <p class="settings-help">
-                Type <strong>creativum://flags</strong> in the address bar to
-                turn experiments on or off, then relaunch Creativum.
-                creativum://themes changes the look; creativum://creativum-urls
-                lists every page of Creativum; creativum://about shows the settings.
+                Type <strong>clayium://flags</strong> in the address bar to
+                turn experiments on or off, then relaunch Clayium.
+                clayium://themes changes the look; clayium://clayium-urls
+                lists every page of Clayium; clayium://about shows the settings.
             </p>
          </section>
 
@@ -7398,7 +7398,7 @@ function showSettings() {
             </p>
 
             <div class="panel-actions">
-                <button type="button" id="settings-themes">Open creativum://themes</button>
+                <button type="button" id="settings-themes">Open clayium://themes</button>
             </div>
 
             <p>Version: ${BROWSER_VERSION}</p>
@@ -7410,11 +7410,11 @@ function showSettings() {
             <p class="settings-help" id="settings-account-state"></p>
 
             <div class="panel-actions">
-                <button type="button" id="settings-account">Open creativum://account</button>
+                <button type="button" id="settings-account">Open clayium://account</button>
             </div>
 
             <p class="settings-help">
-                Without an account Creativum works as ever; only the experiments
+                Without an account Clayium works as ever; only the experiments
                 and the looks ask for one. With an account, bookmarks, history,
                 settings, notes and to-dos are kept on your account server and
                 follow you to every device you sign in on.
@@ -7432,7 +7432,7 @@ function showSettings() {
             </div>
 
             <p class="settings-help">
-                A backup holds everything Creativum keeps in this browser:
+                A backup holds everything Clayium keeps in this browser:
                 settings, look, experiments, bookmarks, history, notes,
                 to-do and scores.
             </p>
@@ -7544,7 +7544,7 @@ function showSettings() {
     $("theme-gate").hidden = !accountRequired();
     $("theme-gate-signin").onclick = () => {
         closePanel();
-        openCreativumPage("creativum://account");
+        openClayiumPage("clayium://account");
     };
     $("settings-account-state").textContent = account
         ? "Signed in as " + account.name + "."
@@ -7553,7 +7553,7 @@ function showSettings() {
             : "No account server is set for this copy, so nothing asks for an account.";
     $("settings-account").onclick = () => {
         closePanel();
-        openCreativumPage("creativum://account");
+        openClayiumPage("clayium://account");
     };
 
     $("theme-setting").onchange = event => {
@@ -7564,12 +7564,12 @@ function showSettings() {
 
     $("settings-themes").onclick = () => {
         closePanel();
-        openCreativumPage("creativum://themes");
+        openClayiumPage("clayium://themes");
     };
 
     $("settings-engine").onclick = () => {
         closePanel();
-        openCreativumPage("creativum://search-engine");
+        openClayiumPage("clayium://search-engine");
     };
 
     $("settings-import-bookmarks").onclick =
@@ -7579,10 +7579,10 @@ function showSettings() {
         () => $("history-file").click();
 
     $("settings-export-bookmarks").onclick =
-        () => exportJSON("creativum-bookmarks.json", bookmarks);
+        () => exportJSON("clayium-bookmarks.json", bookmarks);
 
     $("settings-export-history").onclick =
-        () => exportJSON("creativum-history.json", historyData);
+        () => exportJSON("clayium-history.json", historyData);
 
     $("settings-backup").onclick = exportBackup;
 
@@ -7595,7 +7595,7 @@ function showSettings() {
     $("wisp-details").onclick = () => {
         closePanel();
 
-        navigate("creativum://wisp");
+        navigate("clayium://wisp");
     };
 
     $("wisp-test").onclick = async () => {
@@ -7613,7 +7613,7 @@ function showSettings() {
 
         settings.wispURL = wispURL;
 
-        save("creativum_settings", settings);
+        save("clayium_settings", settings);
 
         button.disabled = true;
         result.hidden = false;
@@ -7624,7 +7624,7 @@ function showSettings() {
         result.textContent = report.ok
             ? "Wisp server " + wispURL + " is working. Websites load through it."
             : "Not working (" + report.code + "): " + report.message
-              + " Open creativum://wisp for details.";
+              + " Open clayium://wisp for details.";
 
         button.disabled = false;
 
@@ -7641,7 +7641,7 @@ function showSettings() {
 
         settings.wispURL = wispURL;
 
-        save("creativum_settings", settings);
+        save("clayium_settings", settings);
 
         closePanel();
 
@@ -7663,7 +7663,7 @@ function showSettings() {
         settings.engine = DEFAULT_ENGINE;
         settings.wispURL = DEFAULT_WISP_URL;
 
-        save("creativum_settings", settings);
+        save("clayium_settings", settings);
 
         applyTheme("11");
 
@@ -7682,9 +7682,9 @@ $("settings-button").onclick = showSettings;
 
 function tellEngineChanged(engine) {
     tabs.forEach(tab => {
-        if (tab.url === "creativum://newtab" && tab.frame) {
+        if (tab.url === "clayium://newtab" && tab.frame) {
             tab.frame.contentWindow.postMessage({
-                creativum: true,
+                clayium: true,
                 type: "engine-changed",
                 engine: engine.id
             }, "*");
@@ -7697,7 +7697,7 @@ function setEngine(id) {
 
     settings.engine = engine.id;
 
-    save("creativum_settings", settings);
+    save("clayium_settings", settings);
 
     setStatus("Search engine: " + engine.name + ". Its page is the homepage.");
 
@@ -7793,7 +7793,7 @@ function showTabSearch() {
 
 /* FULLSCREEN (F11, or the menu): the whole screen, with no browser of
    your own around the window. A browser keeps some keys for itself;
-   in full screen, Creativum can take them all (the experiment below). */
+   in full screen, Clayium can take them all (the experiment below). */
 
 let keyboardLocked = false;
 
@@ -7810,7 +7810,7 @@ function keyboardLockSupported() {
 function applyKeyboardLock() {
     if (!keyboardLockSupported()) return;
 
-    const wanted = flagEnabled("creativum-keyboard-capture");
+    const wanted = flagEnabled("clayium-keyboard-capture");
 
     if (wanted && !keyboardLocked) {
         keyboardLocked = true;
@@ -7831,14 +7831,14 @@ function keyboardCaptureNote() {
     const kept = "Your browser keeps a few keys for itself, such as Ctrl+T, Ctrl+W, Ctrl+Shift+T, Ctrl+L and F11";
 
     if (!keyboardLockSupported()) {
-        return "This browser does not let a page capture the keyboard. " + kept + ", so they never reach Creativum; the menu has the same actions.";
+        return "This browser does not let a page capture the keyboard. " + kept + ", so they never reach Clayium; the menu has the same actions.";
     }
 
-    if (!flagEnabled("creativum-keyboard-capture")) {
-        return kept + ". Creativum can capture the keyboard in full screen: turn on \"Capture the keyboard in full screen\" on creativum://flags.";
+    if (!flagEnabled("clayium-keyboard-capture")) {
+        return kept + ". Clayium can capture the keyboard in full screen: turn on \"Capture the keyboard in full screen\" on clayium://flags.";
     }
 
-    return kept + ". In full screen Creativum captures the keyboard (Chrome and Edge), so every shortcut works there: press F11 or choose Fullscreen in the menu. Press F11, or hold Esc, to leave.";
+    return kept + ". In full screen Clayium captures the keyboard (Chrome and Edge), so every shortcut works there: press F11 or choose Fullscreen in the menu. Press F11, or hold Esc, to leave.";
 }
 
 async function toggleFullscreen() {
@@ -8058,7 +8058,7 @@ function sleepOtherTabs(exceptId) {
 /* Background tabs go to sleep after half an hour, when the experiment is on. */
 const SLEEP_AFTER = 30 * 60 * 1000;
 setInterval(() => {
-    if (!flagEnabled("creativum-sleep-background")) return;
+    if (!flagEnabled("clayium-sleep-background")) return;
     const now = Date.now();
     tabs.forEach(tab => {
         if (tab.id !== activeId && tab.id !== splitTabId && !tab.sleeping && !tab.pinned
@@ -8069,7 +8069,7 @@ setInterval(() => {
 }, 60 * 1000);
 
 /* ---------- THE PAGE INSIDE A TAB ---------- */
-/* A site loaded through the proxy, and Creativum's own pages, are documents
+/* A site loaded through the proxy, and Clayium's own pages, are documents
    this window can read; that is what makes finding, printing, reading and
    darkening a page possible. A page that keeps its document to itself
    simply has none of these. */
@@ -8121,8 +8121,8 @@ function copyText(text) {
 /* The text of the page is searched directly; matches are counted, the
    current one is scrolled into view, and where the browser has the CSS
    Custom Highlight API they are all coloured. */
-const FIND_HIGHLIGHT = "creativum-find";
-const FIND_CURRENT = "creativum-find-current";
+const FIND_HIGHLIGHT = "clayium-find";
+const FIND_CURRENT = "clayium-find-current";
 let find = { open: false, tabId: null, matches: [], index: -1 };
 
 function openFindBar() {
@@ -8155,7 +8155,7 @@ function clearFindHighlights(tabId) {
         css.highlights.delete(FIND_HIGHLIGHT);
         css.highlights.delete(FIND_CURRENT);
     }
-    const style = doc.getElementById("creativum-find-style");
+    const style = doc.getElementById("clayium-find-style");
     if (style) style.remove();
 }
 
@@ -8216,10 +8216,10 @@ function showFindMatch(tab, doc) {
     const current = find.matches[find.index];
     const css = doc.defaultView && doc.defaultView.CSS;
     if (css && css.highlights) {
-        let style = doc.getElementById("creativum-find-style");
+        let style = doc.getElementById("clayium-find-style");
         if (!style) {
             style = doc.createElement("style");
-            style.id = "creativum-find-style";
+            style.id = "clayium-find-style";
             style.textContent = "::highlight(" + FIND_HIGHLIGHT + "){background-color:#ffd54f;color:#000}"
                 + "::highlight(" + FIND_CURRENT + "){background-color:#ff8a1e;color:#000}";
             (doc.head || doc.documentElement).appendChild(style);
@@ -8314,7 +8314,7 @@ function updateReaderButton() {
 }
 
 /* The proxy encodes an address it has rewritten; the original is what
-   Creativum navigates with. */
+   Clayium navigates with. */
 function originalAddress(href) {
     const match = /\/\$\/(https?:\/\/.+)/.exec(String(href || ""));
     return match ? match[1] : href;
@@ -8355,7 +8355,7 @@ function readerPageHTML(article) {
     <button type="button" data-size="1" title="Larger text">A+</button>
     <button type="button" data-dark>Dark</button>
     <span>${article.minutes} min read &middot; ${article.words.toLocaleString()} words</span>
-    <a href="${esc(article.url)}" data-creativum>Show the original page</a>
+    <a href="${esc(article.url)}" data-clayium>Show the original page</a>
 </div>
 <h1>${esc(article.title)}</h1>
 ${article.byline ? `<p class="byline">${esc(article.byline)}</p>` : ""}
@@ -8363,7 +8363,7 @@ ${article.byline ? `<p class="byline">${esc(article.byline)}</p>` : ""}
 <script>
     (function () {
         var send = function (message) {
-            parent.postMessage(Object.assign({ creativum: true, token: ${JSON.stringify(PAGE_TOKEN)} }, message), "*");
+            parent.postMessage(Object.assign({ clayium: true, token: ${JSON.stringify(PAGE_TOKEN)} }, message), "*");
         };
         var size = Number(sessionStorage.getItem("reader-size") || 0);
         function apply() {
@@ -8434,7 +8434,7 @@ function openReaderView() {
 
 /* DARKEN THIS SITE: a per-site switch that inverts the page's colours,
    pictures included and then put back the right way round. */
-let darkSites = load("creativum_dark_sites", []);
+let darkSites = load("clayium_dark_sites", []);
 if (!Array.isArray(darkSites)) darkSites = [];
 
 function isDarkened(url) {
@@ -8452,7 +8452,7 @@ function toggleDarkSite() {
     darkSites = isDarkened(tab.url)
         ? darkSites.filter(item => item !== origin)
         : darkSites.concat(origin);
-    save("creativum_dark_sites", darkSites);
+    save("clayium_dark_sites", darkSites);
     applySiteDark(tab);
     setStatus(isDarkened(tab.url)
         ? "Darkened " + origin + ". The menu turns it off again."
@@ -8463,14 +8463,14 @@ function applySiteDark(tab) {
     const doc = tabDocument(tab);
     if (!doc) return;
     const want = !tab.readerOf && isDarkened(tab.url);
-    let style = doc.getElementById("creativum-dark");
+    let style = doc.getElementById("clayium-dark");
     if (!want) {
         if (style) style.remove();
         return;
     }
     if (style) return;
     style = doc.createElement("style");
-    style.id = "creativum-dark";
+    style.id = "clayium-dark";
     style.textContent = "html{background:#111!important}html>body{filter:invert(94%) hue-rotate(180deg)}"
         + "img,video,picture,canvas,svg,iframe,embed,object{filter:invert(1) hue-rotate(180deg)}";
     (doc.head || doc.documentElement).appendChild(style);
@@ -8541,7 +8541,7 @@ async function refreshAccount() {
             account = null;
             accountToken = null;
             try {
-                localStorage.removeItem("creativum_account_token");
+                localStorage.removeItem("clayium_account_token");
             } catch (error) {}
         }
         return null;
@@ -8552,7 +8552,7 @@ function rememberToken(token) {
     accountToken = token;
     lastSyncAt = 0;
     try {
-        localStorage.setItem("creativum_account_token", token);
+        localStorage.setItem("clayium_account_token", token);
     } catch (error) {}
 }
 
@@ -8579,7 +8579,7 @@ async function signOut() {
     account = null;
     accountToken = null;
     try {
-        localStorage.removeItem("creativum_account_token");
+        localStorage.removeItem("clayium_account_token");
     } catch (error) {}
     setStatus("Signed out. What is saved on this device stays.");
     refreshAccountUI();
@@ -8595,7 +8595,7 @@ async function afterSignIn() {
     try {
         const state = await accountFetch("/api/state");
         if (state.data && typeof state.data === "object") {
-            const lastSync = Number(localStorage.getItem("creativum_last_sync") || 0);
+            const lastSync = Number(localStorage.getItem("clayium_last_sync") || 0);
             const remoteIsNewer = (state.updatedAt || 0) > lastSync;
             SYNC_KEYS.forEach(key => {
                 if (!(key in state.data)) return;
@@ -8608,15 +8608,15 @@ async function afterSignIn() {
                     const seen = new Set();
                     merged = [];
                     [remote, local || []].forEach(list => list.forEach(item => {
-                        const identity = key === "creativum_history" ? item.url + "|" + item.title
-                            : key === "creativum_todo" ? item.text
+                        const identity = key === "clayium_history" ? item.url + "|" + item.title
+                            : key === "clayium_todo" ? item.text
                             : typeof item === "string" ? item : item.url + "|" + item.title;
                         if (!seen.has(identity)) {
                             seen.add(identity);
                             merged.push(item);
                         }
                     }));
-                    if (key === "creativum_history") {
+                    if (key === "clayium_history") {
                         merged.sort((x, y) => (y.at || 0) - (x.at || 0));
                         merged = merged.slice(0, 1000);
                     }
@@ -8658,7 +8658,7 @@ async function pushSync() {
     try {
         await accountFetch("/api/state", { method: "PUT", body: JSON.stringify({ updatedAt: Date.now(), data }) });
         lastSyncAt = Date.now();
-        localStorage.setItem("creativum_last_sync", String(lastSyncAt));
+        localStorage.setItem("clayium_last_sync", String(lastSyncAt));
     } catch (error) {
         setStatus("Could not save to the account: " + error.message);
     }
@@ -8666,12 +8666,12 @@ async function pushSync() {
 
 function refreshAccountUI() {
     tabs.forEach(tab => {
-        if (tab.url === "creativum://account") renderDocument(tab, accountPageHTML({ next: tab.accountNext || null }));
-        else if (tab.url === "creativum://setup") renderDocument(tab, setupPageHTML(tab.setupStep || 0));
+        if (tab.url === "clayium://account") renderDocument(tab, accountPageHTML({ next: tab.accountNext || null }));
+        else if (tab.url === "clayium://setup") renderDocument(tab, setupPageHTML(tab.setupStep || 0));
     });
 }
 
-/* ---------- THE ACCOUNT PAGE (creativum://account) ---------- */
+/* ---------- THE ACCOUNT PAGE (clayium://account) ---------- */
 const ACCOUNT_PAGE_CSS = `
     main { max-width: 640px; }
     .account-form { margin: 18px 0; padding: 16px 18px; border: 1px solid #d9dce1; border-radius: 6px; background: #fff; }
@@ -8689,7 +8689,7 @@ function accountPageScript() {
     return `
     (function () {
         function send(message) {
-            parent.postMessage(Object.assign({ creativum: true, token: ${JSON.stringify(PAGE_TOKEN)} }, message), "*");
+            parent.postMessage(Object.assign({ clayium: true, token: ${JSON.stringify(PAGE_TOKEN)} }, message), "*");
         }
         function wire(id, type, extra) {
             var form = document.getElementById(id);
@@ -8706,9 +8706,9 @@ function accountPageScript() {
         var out = document.getElementById("account-sign-out");
         if (out) out.addEventListener("click", function () { send({ type: "account-logout" }); });
         var cont = document.getElementById("account-continue");
-        if (cont) cont.addEventListener("click", function () { send({ type: "navigate", url: "creativum://" + window.NEXT }); });
+        if (cont) cont.addEventListener("click", function () { send({ type: "navigate", url: "clayium://" + window.NEXT }); });
         document.addEventListener("click", function (event) {
-            var link = event.target.closest("a[data-creativum]");
+            var link = event.target.closest("a[data-clayium]");
             if (!link) return;
             event.preventDefault();
             send({ type: "navigate", url: link.getAttribute("href") });
@@ -8744,7 +8744,7 @@ function accountPageHTML(options = {}) {
         body = `
     <h1>Account</h1>
     <p class="intro">Signed in as <strong>${esc(account.name)}</strong>.</p>
-    <p class="intro">With an account, Creativum keeps your bookmarks, history, settings, notes, to-dos, the look, the experiments and the sites asked to be dark on your account server, so they follow you to every device you sign in on. A change is sent a moment after you make it.</p>
+    <p class="intro">With an account, Clayium keeps your bookmarks, history, settings, notes, to-dos, the look, the experiments and the sites asked to be dark on your account server, so they follow you to every device you sign in on. A change is sent a moment after you make it.</p>
     ${notice ? `<p class="notice">${esc(notice)}</p>` : ""}
     <div class="panel-actions">
         <button type="button" id="account-sign-out">Sign out</button>
@@ -8754,12 +8754,12 @@ function accountPageHTML(options = {}) {
     } else {
         body = `
     <h1>${title}</h1>
-    <p class="intro">Creativum works without an account. ${next ? "Changing the experiments and the looks is for accounts. " : ""}An account also keeps your bookmarks, history, settings, notes and to-dos on your own account server, so they follow you to every device.</p>
+    <p class="intro">Clayium works without an account. ${next ? "Changing the experiments and the looks is for accounts. " : ""}An account also keeps your bookmarks, history, settings, notes and to-dos on your own account server, so they follow you to every device.</p>
     ${error ? `<p class="error" id="account-error">${esc(error)}</p>` : ""}
     ${notice ? `<p class="notice">${esc(notice)}</p>` : ""}
     ${ACCOUNT_SERVER.configured ? accountFormsHTML(false)
-        : `<p class="notice">This copy of Creativum has no account server configured (config.json), so nothing asks for an account and everything is open.</p>`}
-    ${next ? `<p class="muted"><a href="creativum://newtab" data-creativum>Not now</a></p>` : ""}`;
+        : `<p class="notice">This copy of Clayium has no account server configured (config.json), so nothing asks for an account and everything is open.</p>`}
+    ${next ? `<p class="muted"><a href="clayium://newtab" data-clayium>Not now</a></p>` : ""}`;
     }
     return internalPageDocument({
         title,
@@ -8771,7 +8771,7 @@ function accountPageHTML(options = {}) {
     });
 }
 
-/* ---------- THE SETUP PAGE (creativum://setup), shown on the first start ---------- */
+/* ---------- THE SETUP PAGE (clayium://setup), shown on the first start ---------- */
 const SETUP_STEPS = ["Welcome", "Look", "Search engine", "Account", "Done"];
 
 const SETUP_PAGE_CSS = `
@@ -8794,7 +8794,7 @@ function setupPageScript(step) {
     (function () {
         var STEP = ${JSON.stringify(step)};
         function send(message) {
-            parent.postMessage(Object.assign({ creativum: true, token: ${JSON.stringify(PAGE_TOKEN)} }, message), "*");
+            parent.postMessage(Object.assign({ clayium: true, token: ${JSON.stringify(PAGE_TOKEN)} }, message), "*");
         }
         document.addEventListener("click", function (event) {
             var look = event.target.closest("[data-look]");
@@ -8831,7 +8831,7 @@ function setupPageScript(step) {
         var out = document.getElementById("account-sign-out");
         if (out) out.addEventListener("click", function () { send({ type: "account-logout" }); });
         document.addEventListener("click", function (event) {
-            var link = event.target.closest("a[data-creativum]");
+            var link = event.target.closest("a[data-clayium]");
             if (!link) return;
             event.preventDefault();
             send({ type: "navigate", url: link.getAttribute("href") });
@@ -8845,9 +8845,9 @@ function setupPageHTML(step, error) {
     let body = "";
     if (step === 0) {
         body = `
-    <h1>Welcome to Creativum</h1>
+    <h1>Welcome to Clayium</h1>
     <p class="intro">A browser that runs inside a web page. Two quick choices and you are browsing; everything can be changed later.</p>
-    <p class="muted">Creativum used to be called Clayium. If you used it before, your bookmarks, history, settings and look are already here.</p>`;
+    <p class="muted">Clayium used to be called Clayium. If you used it before, your bookmarks, history, settings and look are already here.</p>`;
     } else if (step === 1) {
         const cards = THEMES.map(theme => `
         <li><button type="button" class="look-card${theme.id === current.id ? " in-use" : ""}" data-look="${theme.id}">
@@ -8856,7 +8856,7 @@ function setupPageHTML(step, error) {
         </button></li>`).join("");
         body = `
     <h1>Choose the look</h1>
-    <p class="intro">Windows 11 is the look Creativum starts with. A click on a look shows it at once.</p>
+    <p class="intro">Windows 11 is the look Clayium starts with. A click on a look shows it at once.</p>
     <ul class="look-grid">${cards}
     </ul>`;
     } else if (step === 2) {
@@ -8879,15 +8879,15 @@ function setupPageHTML(step, error) {
     <div class="panel-actions"><button type="button" id="account-sign-out">Sign out</button></div>`
             : `
     <h1>Account, or not</h1>
-    <p class="intro">Creativum works without an account. With one, the experiments and the looks open, and your bookmarks, history, settings, notes and to-dos follow you between devices.</p>
+    <p class="intro">Clayium works without an account. With one, the experiments and the looks open, and your bookmarks, history, settings, notes and to-dos follow you between devices.</p>
     ${error ? `<p class="error">${esc(error)}</p>` : ""}
     ${ACCOUNT_SERVER.configured ? accountFormsHTML(true)
-                : `<p class="notice">This copy of Creativum has no account server configured, so nothing asks for an account and everything is open.</p>`}
+                : `<p class="notice">This copy of Clayium has no account server configured, so nothing asks for an account and everything is open.</p>`}
     <p class="muted">You can also just go on: Next.</p>`;
     } else {
         body = `
     <h1>Ready</h1>
-    <p class="intro">That is everything. The look is <strong>${esc(current.name)}</strong> and searches go through <strong>${esc(currentEngine().name)}</strong>${account ? "; you are signed in as <strong>" + esc(account.name) + "</strong>" : ""}. All of it can be changed later in Settings, and <a href="creativum://docs" data-creativum>Creativum Docs</a> explains the rest.</p>`;
+    <p class="intro">That is everything. The look is <strong>${esc(current.name)}</strong> and searches go through <strong>${esc(currentEngine().name)}</strong>${account ? "; you are signed in as <strong>" + esc(account.name) + "</strong>" : ""}. All of it can be changed later in Settings, and <a href="clayium://docs" data-clayium>Clayium Docs</a> explains the rest.</p>`;
     }
     const nav = `
     <div class="setup-nav">
@@ -8898,7 +8898,7 @@ function setupPageHTML(step, error) {
             : `<button type="button" id="setup-done">Start browsing</button>`}
     </div>`;
     return internalPageDocument({
-        title: "Set up Creativum",
+        title: "Set up Clayium",
         css: TOOL_PAGE_CSS + SETUP_PAGE_CSS,
         body: `<main>${body}
 ${nav}
@@ -8908,16 +8908,16 @@ ${nav}
 }
 
 /* CLEAR BROWSING DATA (Ctrl+Shift+Delete, or the menu): each kind of
-   what Creativum keeps can be cleared on its own. Settings take the look
-   and the experiments with them; Creativum starts again after that. */
+   what Clayium keeps can be cleared on its own. Settings take the look
+   and the experiments with them; Clayium starts again after that. */
 
 const DATA_KINDS = [
-    ["history", "Browsing history", ["creativum_history"]],
-    ["downloads", "List of exports", ["creativum_downloads"]],
-    ["bookmarks", "Bookmarks", ["creativum_bookmarks"]],
-    ["notes", "Notes", ["creativum_notes"]],
-    ["todo", "To-do list", ["creativum_todo"]],
-    ["settings", "Settings, look and experiments", ["creativum_settings", "creativum_flags", THEME_KEY]]
+    ["history", "Browsing history", ["clayium_history"]],
+    ["downloads", "List of exports", ["clayium_downloads"]],
+    ["bookmarks", "Bookmarks", ["clayium_bookmarks"]],
+    ["notes", "Notes", ["clayium_notes"]],
+    ["todo", "To-do list", ["clayium_todo"]],
+    ["settings", "Settings, look and experiments", ["clayium_settings", "clayium_flags", THEME_KEY]]
 ];
 
 function showClearData() {
@@ -8929,7 +8929,7 @@ function showClearData() {
 
     showModal("Clear browsing data", `
         <div id="clear-data">
-            <p>Choose what Creativum should forget. This cannot be undone.</p>
+            <p>Choose what Clayium should forget. This cannot be undone.</p>
             ${checks}
             <div class="clear-kind clear-range">
                 <label for="clear-history-range">Clear history from</label>
@@ -8995,19 +8995,19 @@ function clearData(kindIds, options = {}) {
     return done;
 }
 
-/* BACKUP: everything Creativum keeps, in one file, and back again. */
+/* BACKUP: everything Clayium keeps, in one file, and back again. */
 
 const BACKUP_KEYS = [
-    "creativum_settings",
-    "creativum_flags",
+    "clayium_settings",
+    "clayium_flags",
     THEME_KEY,
-    "creativum_bookmarks",
-    "creativum_history",
-    "creativum_dark_sites",
-    "creativum_downloads",
-    "creativum_notes",
-    "creativum_todo",
-    "creativum_scores"
+    "clayium_bookmarks",
+    "clayium_history",
+    "clayium_dark_sites",
+    "clayium_downloads",
+    "clayium_notes",
+    "clayium_todo",
+    "clayium_scores"
 ];
 
 function buildBackup() {
@@ -9028,12 +9028,12 @@ function buildBackup() {
     /* What is in use now, even when it was never saved because it
        never changed from the default. */
 
-    data["creativum_settings"] = settings;
-    data["creativum_flags"] = flagOverrides;
+    data["clayium_settings"] = settings;
+    data["clayium_flags"] = flagOverrides;
     data[THEME_KEY] = currentTheme().id;
 
     return {
-        app: "Creativum",
+        app: "Clayium",
         version: BROWSER_VERSION,
         saved: new Date().toISOString(),
         data
@@ -9041,7 +9041,7 @@ function buildBackup() {
 }
 
 function exportBackup() {
-    exportJSON("creativum-backup.json", buildBackup());
+    exportJSON("clayium-backup.json", buildBackup());
 }
 
 $("backup-file").addEventListener("change", async event => {
@@ -9052,17 +9052,17 @@ $("backup-file").addEventListener("change", async event => {
     try {
         const backup = JSON.parse(await file.text());
 
-        if (!backup || backup.app !== "Creativum" || !backup.data || typeof backup.data !== "object") {
-            throw new Error("That is not a Creativum backup file.");
+        if (!backup || backup.app !== "Clayium" || !backup.data || typeof backup.data !== "object") {
+            throw new Error("That is not a Clayium backup file.");
         }
 
         const keys = Object.keys(backup.data).filter(key => BACKUP_KEYS.includes(key));
 
-        if (!keys.length) throw new Error("The backup holds nothing Creativum keeps.");
+        if (!keys.length) throw new Error("The backup holds nothing Clayium keeps.");
 
         keys.forEach(key => localStorage.setItem(key, JSON.stringify(backup.data[key])));
 
-        setStatus("Backup restored. Creativum starts again with it...");
+        setStatus("Backup restored. Clayium starts again with it...");
 
         setTimeout(() => location.reload(), 600);
     } catch (error) {
@@ -9183,9 +9183,9 @@ const MENU_ICONS = {
 
 function showMainMenu() {
     openPanel(
-        "Creativum Menu",
+        "Clayium Menu",
         `
-        <h3 class="panel-heading">Creativum Menu</h3>
+        <h3 class="panel-heading">Clayium Menu</h3>
 
         <p class="panel-description">
             Browse and manage your browser.
@@ -9229,13 +9229,13 @@ function showMainMenu() {
 
             <div class="menu-button-list">
                 ${menuButton("menu-user-agent", MENU_ICONS.userAgent, "User-Agent Check")}
-                ${menuButton("menu-docs", MENU_ICONS.about, "Creativum Docs")}
-                ${menuButton("menu-about", MENU_ICONS.about, "About Creativum")}
+                ${menuButton("menu-docs", MENU_ICONS.about, "Clayium Docs")}
+                ${menuButton("menu-about", MENU_ICONS.about, "About Clayium")}
             </div>
         </section>
 
         <div class="menu-version">
-            Creativum ${BROWSER_VERSION}
+            Clayium ${BROWSER_VERSION}
         </div>
         `
     );
@@ -9295,7 +9295,7 @@ function showMainMenu() {
     $("menu-docs").onclick = () => {
         closePanel();
 
-        openCreativumPage("creativum://docs");
+        openClayiumPage("clayium://docs");
     };
 
     $("menu-bookmarks").onclick = () => {
@@ -9310,7 +9310,7 @@ function showMainMenu() {
 
     $("menu-account").onclick = () => {
         closePanel();
-        openCreativumPage("creativum://account");
+        openClayiumPage("clayium://account");
     };
     $("menu-settings").onclick = () => {
         closePanel();
@@ -9319,7 +9319,7 @@ function showMainMenu() {
 
     $("menu-themes").onclick = () => {
         closePanel();
-        openCreativumPage("creativum://themes");
+        openClayiumPage("clayium://themes");
     };
 
     $("menu-downloads").onclick = () => {
@@ -9334,12 +9334,12 @@ function showMainMenu() {
 
     $("menu-about").onclick = () => {
         showModal(
-            "About Creativum",
+            "About Clayium",
             `
             <div style="text-align:center;padding:12px 5px;">
                 <img
                     src="https://i.postimg.cc/CRgv1Nmd/image.png"
-                    alt="Creativum icon"
+                    alt="Clayium icon"
                     style="
                         width:88px;
                         height:88px;
@@ -9349,13 +9349,13 @@ function showMainMenu() {
                 >
 
                 <h2 style="margin:0 0 12px;">
-                    Creativum ${BROWSER_VERSION}
+                    Clayium ${BROWSER_VERSION}
                 </h2>
 
                 <p>An Chromium-like interface built using HTML.</p>
                 <p>Includes Incognito tab mode for secure browsing.</p>
                 <p>Colorful web. On your way.</p>
-                <p>Copyright © December 12, 2026 Creativum</p>
+                <p>Copyright © December 12, 2026 Clayium</p>
                 <p>
                     <small>
                         This is running on your web browser. 
@@ -9396,7 +9396,7 @@ function showUserAgentCheck() {
         <div class="ua-check">
             <p class="panel-description">
                 Browser and device information reported to this page by the
-                browser running Creativum. This information is displayed locally
+                browser running Clayium. This information is displayed locally
                 and is not sent to a server by this feature.
             </p>
 
@@ -9463,7 +9463,7 @@ function closeModal() {
 }
 
 /* AI Mode keeps model execution in the browser window's real origin.
-   Its interface is a separate Creativum tab; the sandboxed page sends
+   Its interface is a separate Clayium tab; the sandboxed page sends
    authenticated requests and receives streamed updates by postMessage. */
 const AI_MODEL_ID = "Llama-3.2-1B-Instruct-q4f32_1-MLC";
 let aiEngine = null;
@@ -9471,9 +9471,9 @@ let aiEnginePromise = null;
 let aiConversation = [];
 
 function sendAIUpdate(tab, kind, text) {
-    if (!tab || !tab.frame || tab.url !== "creativum://ai-mode") return;
+    if (!tab || !tab.frame || tab.url !== "clayium://ai-mode") return;
     tab.frame.contentWindow.postMessage({
-        creativum: true,
+        clayium: true,
         type: "ai-update",
         kind,
         text: String(text || "")
@@ -9511,7 +9511,7 @@ async function loadAIModel(tab) {
     } catch (error) {
         aiEnginePromise = null;
         sendAIUpdate(tab, "load-error", error?.message || error);
-        console.error("Creativum AI Mode model load failed:", error);
+        console.error("Clayium AI Mode model load failed:", error);
         return null;
     }
 }
@@ -9525,7 +9525,7 @@ async function generateAIAnswer(tab, prompt) {
     if (!aiConversation.length) {
         aiConversation.push({
             role: "system",
-            content: "You are Creativum AI, a helpful, accurate, age-appropriate assistant. Be clear about uncertainty and do not claim to have performed actions you cannot perform."
+            content: "You are Clayium AI, a helpful, accurate, age-appropriate assistant. Be clear about uncertainty and do not claim to have performed actions you cannot perform."
         });
     }
 
@@ -9553,7 +9553,7 @@ async function generateAIAnswer(tab, prompt) {
         sendAIUpdate(tab, "response-done");
     } catch (error) {
         sendAIUpdate(tab, "response-error", error?.message || error);
-        console.error("Creativum AI Mode generation failed:", error);
+        console.error("Clayium AI Mode generation failed:", error);
     }
 }
 
@@ -9593,7 +9593,7 @@ $("maximize").onclick = async () => {
 const CLOSED_TEXTS = {
     "95": "It's now safe to turn off your computer.",
     "98": "It's now safe to turn off your computer.",
-    xp: "Creativum is shutting down...",
+    xp: "Clayium is shutting down...",
     vista: "Shutting down...",
     "7": "Shutting down...",
     "8": "Shutting down",
@@ -9615,7 +9615,7 @@ function showClosedScreen() {
 $("close-app").onclick = () => {
     /* Incognito tabs are discarded unless the experiment keeps them. */
 
-    if (!flagEnabled("creativum-keep-incognito")) clearIncognitoTabs();
+    if (!flagEnabled("clayium-keep-incognito")) clearIncognitoTabs();
 
     $("browser").hidden = true;
     $("minimized").hidden = true;
@@ -9639,7 +9639,7 @@ $("reopen-browser").onclick = () => {
 function nextTabId(direction) {
     if (tabs.length < 2 || activeId === null) return activeId;
 
-    if (flagEnabled("creativum-mru-tabs")) {
+    if (flagEnabled("clayium-mru-tabs")) {
         const others = tabs
             .filter(tab => tab.id !== activeId)
             .sort((a, b) => (b.lastActivated || 0) - (a.lastActivated || 0));
@@ -9725,7 +9725,7 @@ document.addEventListener("keydown", event => {
         return;
     }
 
-    /* Chrome-style new-window shortcut falls back to a new Creativum tab. */
+    /* Chrome-style new-window shortcut falls back to a new Clayium tab. */
     if (event.ctrlKey && !event.shiftKey && lower === "n") {
         event.preventDefault();
         createTab();
@@ -9894,7 +9894,7 @@ document.addEventListener("keydown", event => {
         closeFindBar();
 
         /* With the keyboard captured, the browser hands Escape to
-           Creativum. Once nothing is open, leaving full screen is the
+           Clayium. Once nothing is open, leaving full screen is the
            one thing left for it to do. */
 
         if (!somethingOpen && document.fullscreenElement) {
@@ -9904,7 +9904,7 @@ document.addEventListener("keydown", event => {
     }
 });
 
-/* INTERNAL PAGES (creativum://) */
+/* INTERNAL PAGES (clayium://) */
 
 function renderDocument(tab, html) {
     tab.usesSrcdoc = true;
@@ -9913,7 +9913,7 @@ function renderDocument(tab, html) {
        Segoe-compatible fallback for ChromeOS and other platforms. */
     if (isInternalURL(tab.url)) {
         const fontStyles =
-            '<style id="creativum-font-family">' +
+            '<style id="clayium-font-family">' +
             '@font-face{font-family:Selawik;src:url(https://cdn.jsdelivr.net/gh/kiwix/kiwix-desktop@main/resources/fonts/Selawik/selawk.ttf) format("truetype");font-style:normal;font-weight:400;font-display:swap}' +
             '@font-face{font-family:Selawik;src:url(https://cdn.jsdelivr.net/gh/kiwix/kiwix-desktop@main/resources/fonts/Selawik/selawkb.ttf) format("truetype");font-style:normal;font-weight:700;font-display:swap}' +
             '@font-face{font-family:Selawik;src:url(https://cdn.jsdelivr.net/gh/kiwix/kiwix-desktop@main/resources/fonts/Selawik/selawkl.ttf) format("truetype");font-style:normal;font-weight:300;font-display:swap}' +
@@ -9931,7 +9931,7 @@ function renderDocument(tab, html) {
         }
     }
 
-    /* Creativum's own pages (and the reader view) keep their origin so
+    /* Clayium's own pages (and the reader view) keep their origin so
        the window can find in them and print them; a page drawn from a
        website stays sealed off as before. */
     tab.frame.setAttribute(
@@ -9947,14 +9947,14 @@ function renderDocument(tab, html) {
     tab.frame.srcdoc = html;
 }
 
-/* The tool pages, by the name after creativum://: the title of the tab
+/* The tool pages, by the name after clayium://: the title of the tab
    and the function that draws the page. The pages of the window itself
    (New Tab, Themes, Experiments, About, the game, the Wisp test) are
    drawn further down in openInternalPage. */
 
 const INTERNAL_PAGES = {
     account: ["Account", () => accountPageHTML()],
-    setup: ["Set up Creativum", () => setupPageHTML(0)],
+    setup: ["Set up Clayium", () => setupPageHTML(0)],
     bookmarks: ["Bookmarks", bookmarksPageHTML],
     history: ["History", historyPageHTML],
     notes: ["Notes", notesPageHTML],
@@ -9962,7 +9962,7 @@ const INTERNAL_PAGES = {
     calculator: ["Calculator", calculatorPageHTML],
     password: ["Password", passwordPageHTML],
     "search-engine": ["Search engine", searchEnginePageHTML],
-    docs: ["Creativum Docs", docsPageHTML],
+    docs: ["Clayium Docs", docsPageHTML],
     shortcuts: ["Keyboard shortcuts", shortcutsPageHTML],
     "whats-new": ["What's new", whatsNewPageHTML]
 };
@@ -9972,8 +9972,8 @@ function openInternalPage(tab, url) {
 
     const tool = INTERNAL_PAGES[page];
 
-    tab.favicon = CREATIVUM_ICON;
-    tab.iconStatus = "Creativum";
+    tab.favicon = CLAYIUM_ICON;
+    tab.iconStatus = "Clayium";
 
     /* The experiments and the looks ask for an account when this copy has
        an account server; everything else works without one. */
@@ -10017,17 +10017,17 @@ function openInternalPage(tab, url) {
         setTimeout(() => {
             if (activeId === tab.id && tab.frame) tab.frame.focus();
         }, 50);
-    } else if (page === "creativum-urls") {
-        tab.title = "Creativum URLs";
+    } else if (page === "clayium-urls") {
+        tab.title = "Clayium URLs";
 
-        renderDocument(tab, creativumUrlsPageHTML());
+        renderDocument(tab, clayiumUrlsPageHTML());
     } else if (page === "account") {
         tab.title = account ? "Account" : "Sign in";
 
         renderDocument(tab, accountPageHTML({ next: tab.accountNext || null }));
     } else if (page === "setup") {
-        tab.title = "Set up Creativum";
-        tab.setupStep = Number(sessionStorage.getItem("creativum_setup_step")) || 0;
+        tab.title = "Set up Clayium";
+        tab.setupStep = Number(sessionStorage.getItem("clayium_setup_step")) || 0;
 
         renderDocument(tab, setupPageHTML(tab.setupStep));
     } else if (tool) {
@@ -10035,7 +10035,7 @@ function openInternalPage(tab, url) {
 
         renderDocument(tab, tool[1]());
     } else if (page === "about") {
-        tab.title = "About Creativum";
+        tab.title = "About Clayium";
 
         renderDocument(tab, aboutPageHTML());
     } else if (page === "wisp") {
@@ -10060,7 +10060,7 @@ function openInternalPage(tab, url) {
     renderTabs();
 }
 
-/* NEW TAB PAGE (creativum://newtab) */
+/* NEW TAB PAGE (clayium://newtab) */
 
 const NEW_TAB_PAGE_CSS = `
 :root { color-scheme: light; --ntp-bg: #fff; --ntp-text: #202124; --ntp-muted: #5f6368; --ntp-search: #f1f3f4; --ntp-hover: #e8eaed; --ntp-outline: #dadce0; --ntp-accent: #1a73e8; }
@@ -10114,7 +10114,7 @@ const NEW_TAB_PAGE_SCRIPT = `
     "use strict";
 
     function send(message) {
-        message.creativum = true;
+        message.clayium = true;
         message.token = TOKEN;
 
         try {
@@ -10195,8 +10195,8 @@ ${NEW_TAB_PAGE_CSS}
 <body${privateMode ? ' class="private"' : ""}>
 
 <main>
-    <img class="logo" src="logo/Creativum logo (2026-present).svg" alt="Creativum">
-    <h1>Creativum</h1>
+    <img class="logo" src="logo/Clayium logo (2026-present).svg" alt="Clayium">
+    <h1>Clayium</h1>
 
     <form id="search">
         <button type="button" class="add-files" id="add-files" aria-label="Add files and images" title="Add files and images">
@@ -10499,7 +10499,7 @@ const FLAGS_PAGE_SCRIPT = `
     "use strict";
 
     function send(message) {
-        message.creativum = true;
+        message.clayium = true;
         message.token = TOKEN;
 
         try {
@@ -10691,7 +10691,7 @@ const FLAGS_PAGE_SCRIPT = `
         var target = event.target;
 
         var link = target && target.closest
-            ? target.closest("a[data-creativum]") : null;
+            ? target.closest("a[data-clayium]") : null;
 
         if (!link) return;
 
@@ -10705,7 +10705,7 @@ const FLAGS_PAGE_SCRIPT = `
     });
 
     /* The notice is shown only while a change is waiting for the
-       next start. Creativum clears its note when it starts, so after a
+       next start. Clayium clears its note when it starts, so after a
        refresh this is false and nothing is asked for. */
 
     if (PENDING) markChanged();
@@ -10726,7 +10726,7 @@ function flagsPageHTML() {
     }));
 
     /* True when an experiment that is read at startup has changed
-       since Creativum started; the notice is shown until then. */
+       since Clayium started; the notice is shown until then. */
 
     const pending = JSON.stringify(flagsPendingRestart === true);
 
@@ -10777,10 +10777,10 @@ ${FLAGS_PAGE_CSS}
     </p>
 
     <p class="beta">
-        Interested in cool new Creativum features? Visit the
-        <a href="${CREATIVUM_REPOSITORY}" data-creativum>Creativum website</a>,
+        Interested in cool new Clayium features? Visit the
+        <a href="${CLAYIUM_REPOSITORY}" data-clayium>Clayium website</a>,
         or read about everything it does on
-        <a href="creativum://docs" data-creativum>creativum://docs</a>.
+        <a href="clayium://docs" data-clayium>clayium://docs</a>.
     </p>
 
     <div class="tabs" role="tablist">
@@ -10798,7 +10798,7 @@ ${FLAGS_PAGE_CSS}
 <div class="restart-bar" id="restart" hidden>
     <div class="container row">
         <span>
-            Saved. This experiment is read when Creativum starts, so it
+            Saved. This experiment is read when Clayium starts, so it
             takes effect after a refresh. Every other experiment on
             this page applies at once.
         </span>
@@ -10819,7 +10819,7 @@ ${FLAGS_PAGE_SCRIPT}
 }
 
 
-/* THEMES PAGE (creativum://themes) */
+/* THEMES PAGE (clayium://themes) */
 
 const THEMES_PAGE_CSS = `
 html, body { margin: 0; }
@@ -11017,7 +11017,7 @@ const THEMES_PAGE_SCRIPT = `
     "use strict";
 
     function send(message) {
-        message.creativum = true;
+        message.clayium = true;
         message.token = TOKEN;
 
         try {
@@ -11060,7 +11060,7 @@ const THEMES_PAGE_SCRIPT = `
     window.addEventListener("message", function (event) {
         var data = event.data;
 
-        if (!data || data.creativum !== true) return;
+        if (!data || data.clayium !== true) return;
 
         if (data.type === "theme-changed") markActive(String(data.theme));
     });
@@ -11084,8 +11084,8 @@ function themesPageHTML() {
             <h2>${theme.name}</h2>
 
             <p>${
-                theme.css === "Creativum"
-                    ? "Drawn by Creativum itself."
+                theme.css === "Clayium"
+                    ? "Drawn by Clayium itself."
                     : "Drawn with " + theme.css + "."
             }</p>
 
@@ -11118,8 +11118,8 @@ ${THEMES_PAGE_CSS}
 
 <main class="container">
     <p class="intro">
-        Choose the version of Windows Creativum is drawn as. The change is
-        made at once and remembered, so the next time Creativum opens it
+        Choose the version of Windows Clayium is drawn as. The change is
+        made at once and remembered, so the next time Clayium opens it
         looks the same. Settings and the Themes entry in the menu lead
         here too.
     </p>
@@ -11138,10 +11138,10 @@ ${THEMES_PAGE_SCRIPT}
 </html>`;
 }
 
-/* CREATIVUM PIG (creativum://pig) AND creativum://about. Creativum has one
+/* CLAYIUM PIG (clayium://pig) AND clayium://about. Clayium has one
    game, the way Chrome has the dinosaur. Its page is drawn like the
    themes page; the game draws itself on a canvas, in the colours of
-   the look Creativum wears (PALETTES in the script below). */
+   the look Clayium wears (PALETTES in the script below). */
 
 const GAME_PAGE_CSS = `
 html, body { margin: 0; min-height: 100%; }
@@ -11323,14 +11323,14 @@ p {
 }
 `;
 
-/* Shared by the pages drawn here: a way to talk to Creativum, links that
-   open other creativum:// pages in the same tab, and a last chance to
+/* Shared by the pages drawn here: a way to talk to Clayium, links that
+   open other clayium:// pages in the same tab, and a last chance to
    report a result when the page goes away (a game may define
    onPageHide). */
 
 const PAGE_SCRIPT_PRELUDE = `
     function send(message) {
-        message.creativum = true;
+        message.clayium = true;
         message.token = TOKEN;
 
         try {
@@ -11343,7 +11343,7 @@ const PAGE_SCRIPT_PRELUDE = `
     document.addEventListener("click", function (event) {
         var target = event.target;
 
-        var link = target && target.closest ? target.closest("a[data-creativum]") : null;
+        var link = target && target.closest ? target.closest("a[data-clayium]") : null;
 
         if (!link) return;
 
@@ -11357,7 +11357,7 @@ const PAGE_SCRIPT_PRELUDE = `
     });
 `;
 
-const GAME_TITLE = "Creativum Pig";
+const GAME_TITLE = "Clayium Pig";
 
 /* The script of the game, used as it is inside a page that already
    has TOKEN, THEME (the id of the current look, which picks the
@@ -11365,8 +11365,8 @@ const GAME_TITLE = "Creativum Pig";
 
 const PIG_PAGE_SCRIPT = `
 
-    /* CREATIVUM PIG: an endless runner in the spirit of the dinosaur, drawn
-       in the colours of the look Creativum wears (PALETTES below). The
+    /* CLAYIUM PIG: an endless runner in the spirit of the dinosaur, drawn
+       in the colours of the look Clayium wears (PALETTES below). The
        sprites are little shapes drawn into small canvases and snapped to
        whole pixels, so they stay crisp when scaled up. Space, the up
        arrow, W or a tap make the pig jump over hay bales and fences and
@@ -12107,7 +12107,7 @@ const PIG_PAGE_SCRIPT = `
     requestAnimationFrame(loop);
 `;
 
-/* The document of a page drawn by Creativum. */
+/* The document of a page drawn by Clayium. */
 
 function internalPageDocument(options) {
     return `<!DOCTYPE html>
@@ -12169,9 +12169,9 @@ function aboutPageHTML() {
 
     const rows = [
         ["Version", BROWSER_VERSION],
-        ["Look", theme.name + " (" + (theme.css === "Creativum" ? "drawn by Creativum" : theme.css) + ")"],
+        ["Look", theme.name + " (" + (theme.css === "Clayium" ? "drawn by Clayium" : theme.css) + ")"],
         ["Search engine", currentEngine().name],
-        ["Homepage", esc(homepageURL()) + " (the search engine's page, chosen on creativum://search-engine)"],
+        ["Homepage", esc(homepageURL()) + " (the search engine's page, chosen on clayium://search-engine)"],
         ["Wisp server", esc(settings.wispURL || DEFAULT_WISP_URL)],
         ["Experiments on", enabled.length + " of " + FLAGS.length
             + (enabled.length ? ": " + enabled.map(flag => flag.name).join(", ") : "")],
@@ -12187,14 +12187,14 @@ function aboutPageHTML() {
         <div><dt>${name}</dt><dd>${value}</dd></div>`).join("");
 
     return internalPageDocument({
-        title: "About Creativum",
+        title: "About Clayium",
         css: ABOUT_PAGE_CSS,
         body: `
 <main>
-    <h1><img src="${CREATIVUM_ICON}" alt="">About Creativum</h1>
+    <h1><img src="${CLAYIUM_ICON}" alt="">About Clayium</h1>
 
-    <p class="tagline">Creativum is a web browser running in a web browser. Its window is drawn with
-    ${theme.css === "Creativum" ? "Creativum's own modern.css" : theme.css}, and websites are loaded through Scramjet and a Wisp server.</p>
+    <p class="tagline">Clayium is a web browser running in a web browser. Its window is drawn with
+    ${theme.css === "Clayium" ? "Clayium's own modern.css" : theme.css}, and websites are loaded through Scramjet and a Wisp server.</p>
 
     <dl>
 ${list}
@@ -12203,52 +12203,52 @@ ${list}
     <h2>Pages</h2>
 
     <ul>
-${CREATIVUM_URLS.flatMap(([group, pages]) => pages).map(([name, url, note]) =>
-        `        <li><a href="${url}" data-creativum>${url}</a> - ${esc(note)}</li>`).join("\n")}
+${CLAYIUM_URLS.flatMap(([group, pages]) => pages).map(([name, url, note]) =>
+        `        <li><a href="${url}" data-clayium>${url}</a> - ${esc(note)}</li>`).join("\n")}
     </ul>
 
     <h2>Credits</h2>
 
     <p>98.css by Jordan Scales, XP.css by Adam Hammad and Jordan Scales, 7.css by Khang Nguyen Duy (all MIT).
     Scramjet by MercuryWorkshop. Wisp is a protocol by MercuryWorkshop; encrypted connections use epoxy-tls (AGPL-3.0).
-    Creativum by <a href="${CREATIVUM_REPOSITORY}" data-creativum>the-creative-master</a> and UserArham.</p>
+    Clayium by <a href="${CLAYIUM_REPOSITORY}" data-clayium>the-creative-master</a> and UserArham.</p>
 </main>`
     });
 }
 
-/* CREATIVUM URLS (creativum://creativum-urls): every page Creativum draws
+/* CLAYIUM URLS (clayium://clayium-urls): every page Clayium draws
    itself, in groups. Nothing on the page is a website: each address is
-   one of Creativum's own, one click away. A page added to
+   one of Clayium's own, one click away. A page added to
    openInternalPage belongs here too, and so in the list of the about
    page, which is drawn from this one. */
 
-const CREATIVUM_URLS = [
+const CLAYIUM_URLS = [
     ["Every day", [
-        ["New Tab", "creativum://newtab", "The search box and the site shortcuts"],
-        ["Search engine", "creativum://search-engine", "Choose the engine searches use; its page is the homepage"],
-        ["Bookmarks", "creativum://bookmarks", "Every bookmark, with a search box"],
-        ["History", "creativum://history", "Where you have been, and a way to clear it"],
-        ["Notes", "creativum://notes", "A page of notes, saved as you type"],
-        ["To-do", "creativum://todo", "A short list of things to do"]
+        ["New Tab", "clayium://newtab", "The search box and the site shortcuts"],
+        ["Search engine", "clayium://search-engine", "Choose the engine searches use; its page is the homepage"],
+        ["Bookmarks", "clayium://bookmarks", "Every bookmark, with a search box"],
+        ["History", "clayium://history", "Where you have been, and a way to clear it"],
+        ["Notes", "clayium://notes", "A page of notes, saved as you type"],
+        ["To-do", "clayium://todo", "A short list of things to do"]
     ]],
     ["Tools", [
-        ["Calculator", "creativum://calculator", "With the keyboard or the mouse"],
-        ["Password", "creativum://password", "A long random password, made on the spot"],
-        ["Keyboard shortcuts", "creativum://shortcuts", "Every key combination Creativum knows"],
-        ["Wisp test", "creativum://wisp", "Is the connection working"]
+        ["Calculator", "clayium://calculator", "With the keyboard or the mouse"],
+        ["Password", "clayium://password", "A long random password, made on the spot"],
+        ["Keyboard shortcuts", "clayium://shortcuts", "Every key combination Clayium knows"],
+        ["Wisp test", "clayium://wisp", "Is the connection working"]
     ]],
     ["The browser", [
-        ["Themes", "creativum://themes", "The look of the window"],
-        ["Experiments", "creativum://flags", "Turn experiments on or off"],
-        ["Creativum Docs", "creativum://docs", "How everything works: tabs, shortcuts, pages, settings, experiments and your data"],
-        ["What's new", "creativum://whats-new", "The changes of each version"],
-        ["About", "creativum://about", "Version, settings and credits"],
-        ["Account", "creativum://account", "Sign in, create an account, sign out"],
-        ["Setup", "creativum://setup", "The first-start choices: look, search engine, account"],
-        ["Creativum URLs", "creativum://creativum-urls", "This page"]
+        ["Themes", "clayium://themes", "The look of the window"],
+        ["Experiments", "clayium://flags", "Turn experiments on or off"],
+        ["Clayium Docs", "clayium://docs", "How everything works: tabs, shortcuts, pages, settings, experiments and your data"],
+        ["What's new", "clayium://whats-new", "The changes of each version"],
+        ["About", "clayium://about", "Version, settings and credits"],
+        ["Account", "clayium://account", "Sign in, create an account, sign out"],
+        ["Setup", "clayium://setup", "The first-start choices: look, search engine, account"],
+        ["Clayium URLs", "clayium://clayium-urls", "This page"]
     ]],
     ["Fun", [
-        ["Creativum Pig", "creativum://pig", "The game, in the colours of the look"]
+        ["Clayium Pig", "clayium://pig", "The game, in the colours of the look"]
     ]]
 ];
 
@@ -12369,7 +12369,7 @@ button.primary:hover {
     color: #5f6368;
 }
 
-/* Cards in columns (Creativum URLs) and rows (bookmarks, history). */
+/* Cards in columns (Clayium URLs) and rows (bookmarks, history). */
 
 .urls ul,
 .list {
@@ -12840,7 +12840,7 @@ kbd {
 `;
 
 /* A list of rows with a filter box, a count and, when the list says
-   so, a Remove button on each row that tells Creativum. Written without
+   so, a Remove button on each row that tells Clayium. Written without
    template literals so it can live inside one. */
 
 const TOOL_LIST_SCRIPT = `
@@ -12887,31 +12887,31 @@ const TOOL_LIST_SCRIPT = `
     });
 `;
 
-/* Creativum URLs: a card for every page; the whole card opens it. */
+/* Clayium URLs: a card for every page; the whole card opens it. */
 
-function creativumUrlsPageHTML() {
-    const pages = CREATIVUM_URLS.flatMap(([group, list]) => list);
+function clayiumUrlsPageHTML() {
+    const pages = CLAYIUM_URLS.flatMap(([group, list]) => list);
 
-    const sections = CREATIVUM_URLS.map(([group, list]) => `
+    const sections = CLAYIUM_URLS.map(([group, list]) => `
         <section>
             <h2>${esc(group)}</h2>
             <ul>
 ${list.map(([name, url, note]) => `                <li data-url="${esc(url)}">
-                    <div class="main"><a href="${esc(url)}" data-creativum>${esc(name)}</a><small>${esc(note)}</small></div>
+                    <div class="main"><a href="${esc(url)}" data-clayium>${esc(name)}</a><small>${esc(note)}</small></div>
                     <code>${esc(url)}</code>
                 </li>`).join("\n")}
             </ul>
         </section>`).join("\n");
 
     return internalPageDocument({
-        title: "Creativum URLs",
+        title: "Clayium URLs",
         css: TOOL_PAGE_CSS,
         body: `
 <main>
-    <h1>Creativum URLs</h1>
+    <h1>Clayium URLs</h1>
 
-    <p class="intro">${pages.length} pages that Creativum draws itself. Every address here starts with
-    creativum://; type one in the address box or click a card.</p>
+    <p class="intro">${pages.length} pages that Clayium draws itself. Every address here starts with
+    clayium://; type one in the address box or click a card.</p>
 
     <div class="toolbar">
         <input id="q" type="text" placeholder="Filter the list" autocomplete="off" aria-label="Filter the list">
@@ -12938,7 +12938,7 @@ ${sections}
     tidy();
 
     list.addEventListener("click", function (event) {
-        var anchor = event.target.closest ? event.target.closest("a[data-creativum]") : null;
+        var anchor = event.target.closest ? event.target.closest("a[data-clayium]") : null;
 
         if (anchor) return;
 
@@ -12950,8 +12950,8 @@ ${sections}
     });
 }
 
-/* SEARCH ENGINE (creativum://search-engine): a button for each engine
-   Creativum knows, the one in use marked. Choosing one here is the only
+/* SEARCH ENGINE (clayium://search-engine): a button for each engine
+   Clayium knows, the one in use marked. Choosing one here is the only
    way the engine changes, and the engine's page is the homepage. */
 
 function searchEnginePageHTML() {
@@ -12991,19 +12991,19 @@ ${cards}
     });
 }
 
-/* CREATIVUM DOCS (creativum://docs): how everything works. The tables of
+/* CLAYIUM DOCS (clayium://docs): how everything works. The tables of
    shortcuts, pages, looks and experiments are made from the lists the
    browser itself uses, so the page cannot fall behind them. */
 
 function docsPageHTML() {
-    const page = url => `<a href="${url}" data-creativum>${url}</a>`;
+    const page = url => `<a href="${url}" data-clayium>${url}</a>`;
 
     const contents = [
         ["start", "Getting started"],
         ["tabs", "Tabs"],
         ["page", "Finding, printing and reading"],
         ["shortcuts", "Keyboard shortcuts"],
-        ["pages", "Creativum pages"],
+        ["pages", "Clayium pages"],
         ["looks", "Looks"],
         ["settings", "Settings"],
         ["search", "Search and the homepage"],
@@ -13016,7 +13016,7 @@ function docsPageHTML() {
     const shortcutRows = SHORTCUTS.map(([alternatives, text]) => `
             <tr><td>${keysHTML(alternatives)}</td><td>${esc(text)}</td></tr>`).join("");
 
-    const pageRows = CREATIVUM_URLS.flatMap(([group, list]) => list.map(([name, url, text]) => `
+    const pageRows = CLAYIUM_URLS.flatMap(([group, list]) => list.map(([name, url, text]) => `
             <tr><td><small>${esc(group)}</small></td><td>${page(url)}</td><td>${esc(text)}</td></tr>`)).join("");
 
     const lookRows = THEMES.map(theme => `
@@ -13031,13 +13031,13 @@ function docsPageHTML() {
     const toc = contents.map(([id, name]) => `<li><a href="#${id}">${esc(name)}</a></li>`).join("");
 
     return internalPageDocument({
-        title: "Creativum Docs",
+        title: "Clayium Docs",
         css: TOOL_PAGE_CSS + DOCS_PAGE_CSS,
         body: `
 <main class="docs">
-    <h1>Creativum Docs</h1>
+    <h1>Clayium Docs</h1>
 
-    <p class="intro">How everything in Creativum works, for Creativum ${BROWSER_VERSION}. The tables on this page are made from the lists the browser itself uses.</p>
+    <p class="intro">How everything in Clayium works, for Clayium ${BROWSER_VERSION}. The tables on this page are made from the lists the browser itself uses.</p>
 
     <nav class="toc" aria-label="Contents">
         <h2>Contents</h2>
@@ -13048,9 +13048,9 @@ function docsPageHTML() {
 
     <section id="start">
         <h2>Getting started</h2>
-        <p>Creativum is a browser that runs inside a web page. Type an address or a search in the address bar and press Enter. The button at the left of the toolbar opens the menu, with new tabs, the homepage, the history, the bookmarks, the downloads, the look, Settings and these docs.</p>
-        <p>Websites are loaded through a Wisp server and drawn inside Creativum, so sites that refuse to be embedded in another page still work. The server can be changed in Settings &rarr; Network, where it can also be tested.</p>
-        <p>Creativum used to be called Clayium. Nothing from before is lost: <code>clayium://</code> addresses still open their pages, and bookmarks, history, settings and everything else saved were carried over the first time this version started.</p>
+        <p>Clayium is a browser that runs inside a web page. Type an address or a search in the address bar and press Enter. The button at the left of the toolbar opens the menu, with new tabs, the homepage, the history, the bookmarks, the downloads, the look, Settings and these docs.</p>
+        <p>Websites are loaded through a Wisp server and drawn inside Clayium, so sites that refuse to be embedded in another page still work. The server can be changed in Settings &rarr; Network, where it can also be tested.</p>
+        <p>Clayium used to be called Clayium. Nothing from before is lost: <code>clayium://</code> addresses still open their pages, and bookmarks, history, settings and everything else saved were carried over the first time this version started.</p>
         <p>${esc(keyboardCaptureNote())}</p>
     </section>
 
@@ -13062,7 +13062,7 @@ function docsPageHTML() {
             <li><strong>Right-click a tab</strong> for New tab, Reload, Duplicate, Pin, Reopen closed tab, Close, Close other tabs and Close tabs to the right. Ctrl+Shift+T reopens the tab that was closed last.</li>
             <li><strong>Move a tab</strong> with Ctrl+Shift+PageUp and Ctrl+Shift+PageDown. Pinned tabs stay at the start of the strip and show only their icon.</li>
             <li><strong>Two pages at once.</strong> Settings &rarr; Tabs &rarr; Split Tabs, or Ctrl+Shift+S: click one tab, then another, and both are shown side by side.</li>
-            <li><strong>Tabs in a column.</strong> The experiment "Show the tabs in a column on the left" puts the strip down the left of the window, so every tab shows its whole title. See ${page("creativum://flags")}.</li>
+            <li><strong>Tabs in a column.</strong> The experiment "Show the tabs in a column on the left" puts the strip down the left of the window, so every tab shows its whole title. See ${page("clayium://flags")}.</li>
             <li><strong>Incognito tabs</strong> (the menu, or Ctrl+Shift+N) do not save visits to the browsing history.</li>
             <li><strong>Alt+Enter</strong> in the address bar opens what was typed in a new tab, leaving the page shown.</li>
             <li><strong>Tab groups.</strong> Right-click a tab and choose "Add tab to group", then a colour: tabs of one colour sit together with the colour on their top edge. The chip in front of the group shows its name; a click folds the group up or opens it again. "Remove from group" and "Ungroup the whole group" are in the same menu.</li>
@@ -13082,23 +13082,23 @@ function docsPageHTML() {
             <li><strong>Paste and go.</strong> Ctrl+Shift+V, or the address bar's right-click menu, opens an address that is on the clipboard; "Paste and search" searches for it instead.</li>
             <li><strong>Offline.</strong> When the connection drops, a strip over the page says so and offers to try again once it is back.</li>
         </ul>
-        <p>These work on pages Creativum can read: websites loaded through the proxy and Creativum's own pages. A page that keeps its document to itself simply has none of them.</p>
+        <p>These work on pages Clayium can read: websites loaded through the proxy and Clayium's own pages. A page that keeps its document to itself simply has none of them.</p>
     </section>
 
     <section id="shortcuts">
         <h2>Keyboard shortcuts</h2>
-        <p>Every key combination Creativum knows. ${esc(keyboardCaptureNote())}</p>
+        <p>Every key combination Clayium knows. ${esc(keyboardCaptureNote())}</p>
         <table>
             <thead><tr><th>Keys</th><th>What it does</th></tr></thead>
             <tbody>${shortcutRows}
             </tbody>
         </table>
-        <p>The same list is on ${page("creativum://shortcuts")}.</p>
+        <p>The same list is on ${page("clayium://shortcuts")}.</p>
     </section>
 
     <section id="pages">
-        <h2>Creativum pages</h2>
-        <p>Pages of Creativum itself. Every address starts with <code>creativum://</code>; ${page("creativum://creativum-urls")} lists them as well.</p>
+        <h2>Clayium pages</h2>
+        <p>Pages of Clayium itself. Every address starts with <code>clayium://</code>; ${page("clayium://clayium-urls")} lists them as well.</p>
         <table>
             <thead><tr><th>Group</th><th>Address</th><th>What it is for</th></tr></thead>
             <tbody>${pageRows}
@@ -13108,7 +13108,7 @@ function docsPageHTML() {
 
     <section id="looks">
         <h2>Looks</h2>
-        <p>The whole window is drawn in the style of a version of Windows: the title bar, the tabs, the buttons, the menus, the dialogs and the screen shown when Creativum is closed. Choose one in Settings &rarr; Appearance, from the menu, or on ${page("creativum://themes")}; the choice is kept.</p>
+        <p>The whole window is drawn in the style of a version of Windows: the title bar, the tabs, the buttons, the menus, the dialogs and the screen shown when Clayium is closed. Choose one in Settings &rarr; Appearance, from the menu, or on ${page("clayium://themes")}; the choice is kept.</p>
         <table>
             <thead><tr><th>Look</th><th>Style sheet</th></tr></thead>
             <tbody>${lookRows}
@@ -13120,18 +13120,18 @@ function docsPageHTML() {
         <h2>Settings</h2>
         <p>Settings is in the menu. The panel is a form: change what you like and press Enter or Save Settings. Reset Defaults brings back the look, the search engine, the network settings and every experiment.</p>
         <ul>
-            <li><strong>Search.</strong> The engine searches go through, chosen on ${page("creativum://search-engine")}. Its own page is the homepage; there is no separate homepage.</li>
+            <li><strong>Search.</strong> The engine searches go through, chosen on ${page("clayium://search-engine")}. Its own page is the homepage; there is no separate homepage.</li>
             <li><strong>Network.</strong> The Wisp server websites are loaded through, with a test of the connection.</li>
             <li><strong>Tabs.</strong> Split Tabs, and turning a split off.</li>
-            <li><strong>Experiments.</strong> A link to ${page("creativum://flags")}.</li>
+            <li><strong>Experiments.</strong> A link to ${page("clayium://flags")}.</li>
             <li><strong>Appearance.</strong> The look of the window, and a link to the Themes page.</li>
-            <li><strong>Data Management.</strong> Import and export bookmarks and history; save a backup of everything Creativum keeps, and restore one.</li>
+            <li><strong>Data Management.</strong> Import and export bookmarks and history; save a backup of everything Clayium keeps, and restore one.</li>
         </ul>
     </section>
 
     <section id="search">
         <h2>Search and the homepage</h2>
-        <p>Words that are not an address are searched. The engine is chosen on ${page("creativum://search-engine")}, and the Home button and a new tab open that engine's own page.</p>
+        <p>Words that are not an address are searched. The engine is chosen on ${page("clayium://search-engine")}, and the Home button and a new tab open that engine's own page.</p>
         <table>
             <thead><tr><th>Engine</th><th>Its page</th></tr></thead>
             <tbody>${engineRows}
@@ -13142,7 +13142,7 @@ function docsPageHTML() {
 
     <section id="experiments">
         <h2>Experiments</h2>
-        <p>${page("creativum://flags")} turns experiments on, off or back to their default. A choice applies at once. Two experiments are read when Creativum starts, "Restore tabs after relaunch" and "Reopen the tabs from last time"; a change to one of them takes effect after a refresh, and the page says so until then.</p>
+        <p>${page("clayium://flags")} turns experiments on, off or back to their default. A choice applies at once. Two experiments are read when Clayium starts, "Restore tabs after relaunch" and "Reopen the tabs from last time"; a change to one of them takes effect after a refresh, and the page says so until then.</p>
         <table>
             <thead><tr><th>Experiment</th><th>Default</th><th>Id</th></tr></thead>
             <tbody>${experimentRows}
@@ -13152,50 +13152,50 @@ function docsPageHTML() {
 
     <section id="data">
         <h2>Your data</h2>
-        <p>Creativum keeps everything in the storage of the browser it runs in, under names that start with <code>creativum_</code>. Nothing is sent anywhere.</p>
+        <p>Clayium keeps everything in the storage of the browser it runs in, under names that start with <code>clayium_</code>. Nothing is sent anywhere.</p>
         <table>
             <thead><tr><th>What</th><th>Kept as</th></tr></thead>
             <tbody>
-                <tr><td>Settings (engine, Wisp server)</td><td><code>creativum_settings</code></td></tr>
-                <tr><td>Experiment choices</td><td><code>creativum_flags</code></td></tr>
-                <tr><td>The look</td><td><code>creativum_theme</code></td></tr>
-                <tr><td>Bookmarks</td><td><code>creativum_bookmarks</code></td></tr>
-                <tr><td>Browsing history</td><td><code>creativum_history</code></td></tr>
-                <tr><td>Websites asked to be dark</td><td><code>creativum_dark_sites</code></td></tr>
-                <tr><td>Account sign-in token (kept out of backups)</td><td><code>creativum_account_token</code></td></tr>
-                <tr><td>That the setup page was done</td><td><code>creativum_setup_done</code></td></tr>
-                <tr><td>List of exports</td><td><code>creativum_downloads</code></td></tr>
-                <tr><td>Notes</td><td><code>creativum_notes</code></td></tr>
-                <tr><td>To-do list</td><td><code>creativum_todo</code></td></tr>
-                <tr><td>Best score of Creativum Pig</td><td><code>creativum_scores</code></td></tr>
+                <tr><td>Settings (engine, Wisp server)</td><td><code>clayium_settings</code></td></tr>
+                <tr><td>Experiment choices</td><td><code>clayium_flags</code></td></tr>
+                <tr><td>The look</td><td><code>clayium_theme</code></td></tr>
+                <tr><td>Bookmarks</td><td><code>clayium_bookmarks</code></td></tr>
+                <tr><td>Browsing history</td><td><code>clayium_history</code></td></tr>
+                <tr><td>Websites asked to be dark</td><td><code>clayium_dark_sites</code></td></tr>
+                <tr><td>Account sign-in token (kept out of backups)</td><td><code>clayium_account_token</code></td></tr>
+                <tr><td>That the setup page was done</td><td><code>clayium_setup_done</code></td></tr>
+                <tr><td>List of exports</td><td><code>clayium_downloads</code></td></tr>
+                <tr><td>Notes</td><td><code>clayium_notes</code></td></tr>
+                <tr><td>To-do list</td><td><code>clayium_todo</code></td></tr>
+                <tr><td>Best score of Clayium Pig</td><td><code>clayium_scores</code></td></tr>
             </tbody>
         </table>
         <ul>
             <li><strong>Incognito tabs</strong> do not add visits to the history. With "Do not save browsing history" on, no tab does.</li>
             <li><strong>Clear browsing data</strong> (the menu, or Ctrl+Shift+Delete) removes chosen kinds: history, the list of exports, bookmarks, notes, the to-do list, or the settings with the look and the experiments. For the history, a time range can be chosen: all time, the last hour, the last 24 hours or the last 7 days.</li>
-            <li><strong>A backup</strong> (Settings &rarr; Data Management &rarr; Save a backup) is one file with all of it. Restore a backup reads that file back and starts Creativum again with it.</li>
+            <li><strong>A backup</strong> (Settings &rarr; Data Management &rarr; Save a backup) is one file with all of it. Restore a backup reads that file back and starts Clayium again with it.</li>
             <li><strong>Import and export</strong> of bookmarks (JSON or a browser's HTML) and of history are in the same place.</li>
         </ul>
     </section>
 
     <section id="accounts">
         <h2>Accounts</h2>
-        <p>Creativum works without an account. When the copy you use has an account server (the person hosting it sets its address in <code>config.json</code>), the experiments and the looks ask you to sign in; everything else is open.</p>
+        <p>Clayium works without an account. When the copy you use has an account server (the person hosting it sets its address in <code>config.json</code>), the experiments and the looks ask you to sign in; everything else is open.</p>
         <ul>
-            <li><strong>Create an account</strong> on ${page("creativum://account")} (or the menu): a name of 3 to 32 letters, digits, dots, underscores or hyphens, and a password of at least 8 characters. There is no limit on the number of accounts.</li>
+            <li><strong>Create an account</strong> on ${page("clayium://account")} (or the menu): a name of 3 to 32 letters, digits, dots, underscores or hyphens, and a password of at least 8 characters. There is no limit on the number of accounts.</li>
             <li><strong>What is kept.</strong> With an account, bookmarks, history, settings, the look, the experiments, notes, to-dos and the sites asked to be dark are kept on the account server and follow you to every device you sign in on. A change is sent a moment after it is made; on signing in, what the account has is merged with what the device has (bookmarks and history are joined, the rest takes the newer).</li>
             <li><strong>The server is yours.</strong> <code>backend.js</code> in the repository is the whole account server: run it with Node.js 22 or newer (<code>node backend.js</code>), put its address in <code>config.json</code>, and nothing else is needed. Passwords are hashed with scrypt; a sign-in is a token that lasts 30 days.</li>
-            <li><strong>Set up again.</strong> ${page("creativum://setup")} shows the first-start choices (look, search engine, account) at any time.</li>
+            <li><strong>Set up again.</strong> ${page("clayium://setup")} shows the first-start choices (look, search engine, account) at any time.</li>
         </ul>
     </section>
 
     <section id="trouble">
         <h2>Troubleshooting</h2>
         <ul>
-            <li><strong>A website does not load.</strong> Check the Wisp server: Settings &rarr; Network &rarr; Test Wisp server, or ${page("creativum://wisp")}. A different server address can be entered there.</li>
-            <li><strong>An experiment did something you do not like.</strong> Set it back to Default on ${page("creativum://flags")}, or Reset all. A choice applies at once; the two that are read at startup apply after a refresh.</li>
+            <li><strong>A website does not load.</strong> Check the Wisp server: Settings &rarr; Network &rarr; Test Wisp server, or ${page("clayium://wisp")}. A different server address can be entered there.</li>
+            <li><strong>An experiment did something you do not like.</strong> Set it back to Default on ${page("clayium://flags")}, or Reset all. A choice applies at once; the two that are read at startup apply after a refresh.</li>
             <li><strong>Settings are not what they were.</strong> Settings &rarr; Reset Defaults, or restore a backup.</li>
-            <li><strong>Creativum itself.</strong> ${page("creativum://about")} shows the version, the look, the engine and what is stored.</li>
+            <li><strong>Clayium itself.</strong> ${page("clayium://about")} shows the version, the look, the engine and what is stored.</li>
         </ul>
     </section>
 </main>`,
@@ -13295,7 +13295,7 @@ kbd {
 }
 `;
 
-/* BOOKMARKS (creativum://bookmarks) */
+/* BOOKMARKS (clayium://bookmarks) */
 
 function bookmarksPageHTML() {
     const rows = bookmarks.map(item => {
@@ -13304,7 +13304,7 @@ function bookmarksPageHTML() {
         return `
         <li data-url="${url}">
             <img src="${esc(iconForURL(item.url))}" alt="">
-            <div class="main"><a href="${url}" data-creativum>${esc(item.title || fallbackTitle(item.url))}</a><small>${url}</small></div>
+            <div class="main"><a href="${url}" data-clayium>${esc(item.title || fallbackTitle(item.url))}</a><small>${url}</small></div>
             <button type="button" data-remove>Remove</button>
         </li>`;
     }).join("");
@@ -13335,8 +13335,8 @@ ${rows}
     });
 }
 
-/* HISTORY (creativum://history). The list is what Creativum has recorded;
-   clearing it goes through Creativum, which keeps the record. */
+/* HISTORY (clayium://history). The list is what Clayium has recorded;
+   clearing it goes through Clayium, which keeps the record. */
 
 function historyPageHTML() {
     const rows = historyData.map(item => {
@@ -13347,7 +13347,7 @@ function historyPageHTML() {
         return `
         <li data-url="${url}">
             <img src="${esc(iconForURL(item.url))}" alt="">
-            <div class="main"><a href="${url}" data-creativum>${esc(item.title || fallbackTitle(item.url))}</a><small>${url}</small></div>
+            <div class="main"><a href="${url}" data-clayium>${esc(item.title || fallbackTitle(item.url))}</a><small>${url}</small></div>
             <span class="date">${esc(item.date || "")}</span>
         </li>`;
     }).join("");
@@ -13360,7 +13360,7 @@ function historyPageHTML() {
     <h1>History</h1>
 
     <p class="intro">${historyData.length
-        ? "The pages Creativum has opened, newest first. Incognito pages are never recorded."
+        ? "The pages Clayium has opened, newest first. Incognito pages are never recorded."
         : "Nothing recorded yet. Pages you open are listed here; incognito pages never are."}</p>
 
     <div class="toolbar"${historyData.length ? "" : " hidden"}>
@@ -13405,10 +13405,10 @@ ${rows}
     });
 }
 
-/* NOTES (creativum://notes): one page of text, kept by Creativum. */
+/* NOTES (clayium://notes): one page of text, kept by Clayium. */
 
 function notesPageHTML() {
-    const text = String(load("creativum_notes", "") || "");
+    const text = String(load("clayium_notes", "") || "");
 
     return internalPageDocument({
         title: "Notes",
@@ -13443,10 +13443,10 @@ function notesPageHTML() {
     });
 }
 
-/* TO-DO (creativum://todo): a short list, kept by Creativum. */
+/* TO-DO (clayium://todo): a short list, kept by Clayium. */
 
 function todoItems() {
-    const stored = load("creativum_todo", []);
+    const stored = load("clayium_todo", []);
 
     if (!Array.isArray(stored)) return [];
 
@@ -13593,7 +13593,7 @@ function todoPageHTML() {
     });
 }
 
-/* CALCULATOR (creativum://calculator): keys like those of the Windows
+/* CALCULATOR (clayium://calculator): keys like those of the Windows
    calculator, with the keyboard doing the same as the buttons. */
 
 const CALCULATOR_KEYS = [
@@ -13749,7 +13749,7 @@ ${keys}
     });
 }
 
-/* PASSWORD (creativum://password): a random password made in the page,
+/* PASSWORD (clayium://password): a random password made in the page,
    with the characters of the kinds chosen. Nothing leaves the page. */
 
 function passwordPageHTML() {
@@ -13899,7 +13899,7 @@ function passwordPageHTML() {
     });
 }
 
-/* KEYBOARD SHORTCUTS (creativum://shortcuts): what the keys do, kept
+/* KEYBOARD SHORTCUTS (clayium://shortcuts): what the keys do, kept
    next to the key handler they describe. Each entry is the keys (a
    list of alternatives, each a list of key names) and what they do. */
 
@@ -13952,7 +13952,7 @@ function shortcutsPageHTML() {
 <main>
     <h1>Keyboard shortcuts</h1>
 
-    <p class="intro">What the keys do while Creativum has the focus, as the address box does not.</p>
+    <p class="intro">What the keys do while Clayium has the focus, as the address box does not.</p>
 
     <p class="note">${esc(keyboardCaptureNote())}</p>
 
@@ -13968,7 +13968,7 @@ ${rows}
     });
 }
 
-/* WHAT'S NEW (creativum://whats-new): the changes of each version, the
+/* WHAT'S NEW (clayium://whats-new): the changes of each version, the
    newest first. */
 
 const RELEASE_NOTES = [
@@ -13976,7 +13976,7 @@ const RELEASE_NOTES = [
         version: "163.0.1214.0001",
         date: "December 2026",
         changes: [
-            "Creativum is the new name of Clayium. Addresses from before (clayium://...) still open their pages, and bookmarks, history, settings, notes, to-dos, the look and the experiments are carried over on the first start.",
+            "Clayium is the new name of Clayium. Addresses from before (clayium://...) still open their pages, and bookmarks, history, settings, notes, to-dos, the look and the experiments are carried over on the first start.",
             "Find in page (Ctrl+F or F3) counts the matches, steps through them and colours them; Enter and Shift+Enter go to the next or previous match.",
             "Print (Ctrl+P) prints the page that is open.",
             "Reader view draws the article of a page without the rest of the site: a button appears in the address bar when a page can be read this way, with text size and a dark option.",
@@ -13985,10 +13985,10 @@ const RELEASE_NOTES = [
             "Sleeping tabs free memory: right-click a tab to put it to sleep, or the other tabs; it loads again when you switch to it. The experiment \"Put background tabs to sleep\" does this after 30 minutes.",
             "Paste and go, paste and search: Ctrl+Shift+V, or the address bar's right-click menu.",
             "Clear browsing data can clear the history of the last hour, day or week only.",
-            "When the connection drops, Creativum says so at the top of the page and offers to try again.",
+            "When the connection drops, Clayium says so at the top of the page and offers to try again.",
             "Copy link in the right-click menu of a tab.",
-            "Accounts, optional: with the self-hosted account server (backend.js, address in config.json), signing in unlocks the experiments and the looks, and keeps bookmarks, history, settings, notes and to-dos on the server so they follow you between devices. creativum://account signs in, creates an account and signs out; there is no limit on accounts.",
-            "Setup on the first start (creativum://setup): the look (Windows 11 to begin with), the search engine, and an account or not."
+            "Accounts, optional: with the self-hosted account server (backend.js, address in config.json), signing in unlocks the experiments and the looks, and keeps bookmarks, history, settings, notes and to-dos on the server so they follow you between devices. clayium://account signs in, creates an account and signs out; there is no limit on accounts.",
+            "Setup on the first start (clayium://setup): the look (Windows 11 to begin with), the search engine, and an account or not."
         ]
     },
     {
@@ -14004,19 +14004,19 @@ const RELEASE_NOTES = [
         date: "December 2026",
         changes: [
             "The keyboard is captured in full screen (Chrome and Edge): every shortcut works there, even the keys the browser otherwise keeps for itself, such as Ctrl+T, Ctrl+W, Ctrl+Shift+T and Ctrl+L. Press F11 or choose Fullscreen in the menu; press F11 or hold Esc to leave. It is the experiment \"Capture the keyboard in full screen\".",
-            "The Keyboard shortcuts page and Creativum Docs say which keys the browser keeps and what to do about it, for the browser Creativum runs in."
+            "The Keyboard shortcuts page and Clayium Docs say which keys the browser keeps and what to do about it, for the browser Clayium runs in."
         ]
     },
     {
         version: "160.0.1212.0002",
         date: "December 2026",
         changes: [
-            "Vertical Tabs: creativum://flags can put the tab strip in a column down the left of the window, with every tab showing its whole title.",
-            "Experiments apply at once. Only the two that are read when Creativum starts (restoring tabs, reopening the tabs from last time) wait for a refresh, and the notice for them goes away after a refresh.",
-            "Creativum Docs: creativum://docs explains everything (tabs, shortcuts, pages, looks, settings, experiments, your data), with tables made from the browser's own lists. It is in the menu, on the Creativum URLs page and on the About page.",
+            "Vertical Tabs: clayium://flags can put the tab strip in a column down the left of the window, with every tab showing its whole title.",
+            "Experiments apply at once. Only the two that are read when Clayium starts (restoring tabs, reopening the tabs from last time) wait for a refresh, and the notice for them goes away after a refresh.",
+            "Clayium Docs: clayium://docs explains everything (tabs, shortcuts, pages, looks, settings, experiments, your data), with tables made from the browser's own lists. It is in the menu, on the Clayium URLs page and on the About page.",
             "Search tabs: Ctrl+Shift+A, or the new button in the tab strip, lists the open tabs to find one by title or address.",
             "Clear browsing data (the menu, or Ctrl+Shift+Delete): history, the list of exports, bookmarks, notes, the to-do list, or the settings with the look and the experiments, each on its own.",
-            "Backup and restore (Settings > Data Management): one file with everything Creativum keeps, and a way to read it back.",
+            "Backup and restore (Settings > Data Management): one file with everything Clayium keeps, and a way to read it back.",
             "F11 for full screen, Alt+Enter in the address bar to open what was typed in a new tab, and tab tooltips that show the address, and experiments for the cursor in the address bar of a new tab, seconds in the clock, the search-tabs button and opening the bookmarks bar in a new tab."
         ]
     },
@@ -14024,7 +14024,7 @@ const RELEASE_NOTES = [
         version: "151.5.1209.0003",
         date: "December 2026",
         changes: [
-            "The search engine is chosen on creativum://search-engine, a page with a button for each engine. The switcher on the New Tab page and the homepage setting are gone: the engine's own page is the homepage."
+            "The search engine is chosen on clayium://search-engine, a page with a button for each engine. The switcher on the New Tab page and the homepage setting are gone: the engine's own page is the homepage."
         ]
     },
     {
@@ -14043,7 +14043,7 @@ const RELEASE_NOTES = [
             "The Search engine switcher is the one on the New Tab page; Settings no longer has a second one.",
             "The engine chosen is also the page the Home button and a new tab open, unless a homepage of your own is set.",
             "Windows 8, 10 and 11 are drawn again, each with its own frame, tab strip, controls and desktop.",
-            "creativum://creativum-urls lists only the pages of Creativum, and there are eight more: Bookmarks, History, Notes, To-do, Calculator, Password, Keyboard shortcuts and What's new."
+            "clayium://clayium-urls lists only the pages of Clayium, and there are eight more: Bookmarks, History, Notes, To-do, Calculator, Password, Keyboard shortcuts and What's new."
         ]
     },
     {
@@ -14059,7 +14059,7 @@ const RELEASE_NOTES = [
         version: "150.0.1205.0002",
         date: "December 2026",
         changes: [
-            "creativum://pig stays as the one game, with sprites drawn anew as pixel art and a palette for every look.",
+            "clayium://pig stays as the one game, with sprites drawn anew as pixel art and a palette for every look.",
             "Snake, Pong and Minesweeper, the games list and the Games menu entry were removed."
         ]
     },
@@ -14067,8 +14067,8 @@ const RELEASE_NOTES = [
         version: "149.0.1205.0001",
         date: "December 2026",
         changes: [
-            "Closing Creativum shows the shutdown screen of the chosen look, with a Reopen button.",
-            "creativum://about, the games and the pages that went with them, and more experiments."
+            "Closing Clayium shows the shutdown screen of the chosen look, with a Reopen button.",
+            "clayium://about, the games and the pages that went with them, and more experiments."
         ]
     },
     {
@@ -14083,7 +14083,7 @@ const RELEASE_NOTES = [
 function whatsNewPageHTML() {
     const releases = RELEASE_NOTES.map(release => `
     <section class="release">
-        <h2>Creativum ${esc(release.version)}</h2>
+        <h2>Clayium ${esc(release.version)}</h2>
         <div class="date">${esc(release.date)}</div>
         <ul>
 ${release.changes.map(change => `            <li>${esc(change)}</li>`).join("\n")}
@@ -14097,7 +14097,7 @@ ${release.changes.map(change => `            <li>${esc(change)}</li>`).join("\n"
 <main>
     <h1>What's new</h1>
 
-    <p class="intro">The changes of each version of Creativum, the newest first.</p>
+    <p class="intro">The changes of each version of Clayium, the newest first.</p>
 ${releases}
 </main>`
     });
@@ -14168,7 +14168,7 @@ button {
 `;
 
 function errorPageHTML(options) {
-    const title = esc(options.title || options.url || "Creativum");
+    const title = esc(options.title || options.url || "Clayium");
 
     return `<!DOCTYPE html>
 <html lang="en">
@@ -14215,7 +14215,7 @@ ${ERROR_PAGE_CSS}
 <script>
 (function () {
     function send(message) {
-        message.creativum = true;
+        message.clayium = true;
         message.token = ${JSON.stringify(PAGE_TOKEN)};
 
         try {
@@ -14245,7 +14245,7 @@ ${ERROR_PAGE_CSS}
 </html>`;
 }
 
-/* WISP TEST PAGE (creativum://wisp) */
+/* WISP TEST PAGE (clayium://wisp) */
 
 const WISP_TEST_PAGE_CSS = `
 html, body { margin: 0; padding: 0; }
@@ -14310,7 +14310,7 @@ const WISP_TEST_PAGE_SCRIPT = `
     "use strict";
 
     function send(message) {
-        message.creativum = true;
+        message.clayium = true;
         message.token = TOKEN;
 
         try {
@@ -14364,7 +14364,7 @@ const WISP_TEST_PAGE_SCRIPT = `
     window.addEventListener("message", function (event) {
         var data = event.data;
 
-        if (!data || data.creativum !== true || data.type !== "wisp-report") return;
+        if (!data || data.clayium !== true || data.type !== "wisp-report") return;
 
         var report = data.report;
 
@@ -14409,7 +14409,7 @@ ${WISP_TEST_PAGE_CSS}
 <main class="container">
     <h1>Wisp</h1>
 
-    <p class="muted">Creativum ${BROWSER_VERSION} &middot; ${esc(server)}</p>
+    <p class="muted">Clayium ${BROWSER_VERSION} &middot; ${esc(server)}</p>
 
     <div class="summary" id="summary">
         <h2>Testing&hellip;</h2>
@@ -14466,7 +14466,7 @@ function wispServerURL() {
 }
 
 /* Load the proxy runtime only when a tab actually needs web browsing.
-   Internal Creativum pages do not need these large scripts at startup. */
+   Internal Clayium pages do not need these large scripts at startup. */
 let scramjetRuntimePromise = null;
 
 function loadScramjetRuntime() {
@@ -14521,7 +14521,7 @@ function loadScramjetRuntime() {
     return promise;
 }
 
-/* Initialize the runtime during Creativum startup rather than waiting for the
+/* Initialize the runtime during Clayium startup rather than waiting for the
    first website navigation. Navigation still awaits this shared promise,
    so an early click cannot race the script downloads. */
 loadScramjetRuntime().catch(error => {
@@ -14549,8 +14549,8 @@ function getScramjetController() {
         }
 
         const registration = await navigator.serviceWorker.register(
-            CREATIVUM_BASE_PATH + "sw.js",
-            {scope: CREATIVUM_BASE_PATH, updateViaCache: "none"}
+            CLAYIUM_BASE_PATH + "sw.js",
+            {scope: CLAYIUM_BASE_PATH, updateViaCache: "none"}
         );
         await navigator.serviceWorker.ready;
 
@@ -14577,7 +14577,7 @@ function getScramjetController() {
         }
         if (!serviceworker) {
             throw new Error(
-                "Scramjet service worker activated but does not control this Creativum page. Reload Creativum and try again."
+                "Scramjet service worker activated but does not control this Clayium page. Reload Clayium and try again."
             );
         }
 
@@ -14588,7 +14588,7 @@ function getScramjetController() {
             serviceworker,
             transport,
             config: {
-                prefix: CREATIVUM_BASE_PATH + "~/sj/",
+                prefix: CLAYIUM_BASE_PATH + "~/sj/",
                 scramjetPath: SCRAMJET_ASSET_PATH + "scramjet.js",
                 injectPath: SCRAMJET_ASSET_PATH + "controller.inject.js",
                 wasmPath: SCRAMJET_ASSET_PATH + "scramjet.wasm"
@@ -14873,7 +14873,7 @@ function wispErrorMessage(code, host, server) {
         case "ERR_CONNECTION_TIMED_OUT":
             return host + " took too long to respond.";
         case "ERR_PROXY_CONNECTION_FAILED":
-            return "Creativum could not connect to the Wisp server at "
+            return "Clayium could not connect to the Wisp server at "
                 + server + ". Check the Wisp server URL in Settings.";
         case "ERR_NAME_NOT_RESOLVED":
             return host + "'s server IP address could not be found.";
@@ -14882,14 +14882,14 @@ function wispErrorMessage(code, host, server) {
         case "ERR_CONNECTION_RESET":
             return "The connection was reset.";
         case "ERR_HTTP2_PROTOCOL_ERROR":
-            return "The Wisp server reset or rejected an HTTP/2 stream. Creativum reconnected once; try again or use another Wisp server.";
+            return "The Wisp server reset or rejected an HTTP/2 stream. Clayium reconnected once; try again or use another Wisp server.";
         case "ERR_ADDRESS_UNREACHABLE":
             return host + " is unreachable.";
         case "ERR_CERT_AUTHORITY_INVALID":
-            return "Creativum could not verify the security certificate of "
+            return "Clayium could not verify the security certificate of "
                 + host + ".";
         case "ERR_SSL_PROTOCOL_ERROR":
-            return "Creativum could not establish a secure connection to "
+            return "Clayium could not establish a secure connection to "
                 + host + ".";
         case "ERR_ACCESS_DENIED":
             return "The Wisp server refused to load " + host + ".";
@@ -14901,7 +14901,7 @@ function wispErrorMessage(code, host, server) {
 }
 
 /* Runs the Wisp path step by step and reports where it stops, for
-   Settings > Network and creativum://wisp. */
+   Settings > Network and clayium://wisp. */
 
 async function wispSelfTest() {
     const server = wispServerURL();
@@ -15011,7 +15011,7 @@ async function runWispTest(tab) {
         if (!tab.frame || !tab.usesSrcdoc) return;
 
         tab.frame.contentWindow.postMessage({
-            creativum: true,
+            clayium: true,
             type: "wisp-report",
             report
         }, "*");
@@ -15048,7 +15048,7 @@ function adoptFinalURL(tab, originalURL, finalURL) {
         historyData[0].url = finalURL;
         historyData[0].title = tab.title;
 
-        save("creativum_history", historyData);
+        save("clayium_history", historyData);
     }
 
     if (activeId === tab.id) $("address").value = finalURL;
@@ -15083,14 +15083,14 @@ function decodeText(bytes, contentType) {
 }
 
 /* Runs inside Wisp pages: links, GET forms and popups are handed back
-   to Creativum so they load through the Wisp server as well. */
+   to Clayium so they load through the Wisp server as well. */
 
 const WISP_PAGE_SCRIPT = `
 (function () {
     "use strict";
 
     function send(message) {
-        message.creativum = true;
+        message.clayium = true;
 
         try {
             window.parent.postMessage(message, "*");
@@ -15361,7 +15361,7 @@ img { position: absolute; inset: 0; margin: auto; max-width: 100%; max-height: 1
     var image = document.querySelector("img");
 
     function send(message) {
-        message.creativum = true;
+        message.clayium = true;
 
         try { window.parent.postMessage(message, "*"); } catch (error) {}
     }
@@ -15501,7 +15501,7 @@ async function loadThroughScramjet(tab, url) {
         console.error("Scramjet failed to initialize or navigate:", error);
         const message = "Scramjet could not start: "
             + String(error?.message || error)
-            + ". Check the service worker and runtime assets, then reload Creativum.";
+            + ". Check the service worker and runtime assets, then reload Clayium.";
         if (activeId === tab.id) setStatus(message);
         // Never silently downgrade to the HTML-only legacy loader. That hides
         // Scramjet failures and makes a broken proxy look like a successful load.
@@ -15511,19 +15511,19 @@ async function loadThroughScramjet(tab, url) {
             + "pre{white-space:pre-wrap;background:#fff;padding:12px;border:1px solid #ccc}</style>"
             + "<h2>Scramjet could not start</h2><pre>"
             + String(error?.message || error).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c]))
-            + "</pre><p>Reload Creativum after the service worker has activated.</p>";
+            + "</pre><p>Reload Clayium after the service worker has activated.</p>";
     }
 }
 
 /* MESSAGES FROM EMBEDDED PAGES */
 
-/* Webpages may ask Creativum to open a link; everything else needs the
-   token that only pages drawn by Creativum themselves carry. */
+/* Webpages may ask Clayium to open a link; everything else needs the
+   token that only pages drawn by Clayium themselves carry. */
 
 window.addEventListener("message", event => {
     const data = event.data;
 
-    if (!data || data.creativum !== true || typeof data.type !== "string") {
+    if (!data || data.clayium !== true || typeof data.type !== "string") {
         return;
     }
 
@@ -15544,10 +15544,10 @@ window.addEventListener("message", event => {
             signingIn.then(() => {
                 if (data.fromSetup) {
                     tab.setupStep = 3;
-                    sessionStorage.setItem("creativum_setup_step", "3");
+                    sessionStorage.setItem("clayium_setup_step", "3");
                     renderDocument(tab, setupPageHTML(3));
                 } else if (next) {
-                    navigate("creativum://" + next, true, tab);
+                    navigate("clayium://" + next, true, tab);
                 } else {
                     renderDocument(tab, accountPageHTML({ notice: "Signed in as " + account.name + "." }));
                 }
@@ -15560,14 +15560,14 @@ window.addEventListener("message", event => {
         case "account-logout":
             if (!trusted) return;
             signOut().then(() => {
-                if (tab.url === "creativum://account") renderDocument(tab, accountPageHTML({ notice: "Signed out." }));
-                else if (tab.url === "creativum://setup") renderDocument(tab, setupPageHTML(2));
+                if (tab.url === "clayium://account") renderDocument(tab, accountPageHTML({ notice: "Signed out." }));
+                else if (tab.url === "clayium://setup") renderDocument(tab, setupPageHTML(2));
             });
             break;
         case "setup-step":
             if (!trusted) return;
             tab.setupStep = Math.max(0, Math.min(4, Number(data.step) || 0));
-            sessionStorage.setItem("creativum_setup_step", String(tab.setupStep));
+            sessionStorage.setItem("clayium_setup_step", String(tab.setupStep));
             renderDocument(tab, setupPageHTML(tab.setupStep));
             break;
         case "setup-look":
@@ -15578,9 +15578,9 @@ window.addEventListener("message", event => {
             break;
         case "setup-done":
             if (!trusted) return;
-            save("creativum_setup_done", true);
+            save("clayium_setup_done", true);
             try {
-                sessionStorage.removeItem("creativum_setup_step");
+                sessionStorage.removeItem("clayium_setup_step");
             } catch (error) {}
             if (account) pushSync();
             navigate(homepageURL(), true, tab);
@@ -15653,19 +15653,19 @@ window.addEventListener("message", event => {
             break;
 
         case "ai-mode":
-            if (trusted && tab.url === "creativum://newtab") {
-                createTab("creativum://ai-mode", {incognito: tab.isIncognito});
+            if (trusted && tab.url === "clayium://newtab") {
+                createTab("clayium://ai-mode", {incognito: tab.isIncognito});
             }
             break;
 
         case "ai-page-ready":
-            if (trusted && tab.url === "creativum://ai-mode") {
+            if (trusted && tab.url === "clayium://ai-mode") {
                 loadAIModel(tab);
             }
             break;
 
         case "ai-prompt":
-            if (trusted && tab.url === "creativum://ai-mode") {
+            if (trusted && tab.url === "clayium://ai-mode") {
                 const prompt = String(data.prompt || "").trim().slice(0, 4000);
                 if (prompt) generateAIAnswer(tab, prompt);
             }
@@ -15677,7 +15677,7 @@ window.addEventListener("message", event => {
 
                 /* The pages that choose the engine show the new one. */
 
-                redrawInternalPage("creativum://search-engine");
+                redrawInternalPage("clayium://search-engine");
             }
             break;
 
@@ -15690,7 +15690,7 @@ window.addEventListener("message", event => {
             break;
 
         case "bookmark-remove":
-            if (trusted && tab.url === "creativum://bookmarks") {
+            if (trusted && tab.url === "clayium://bookmarks") {
                 removeBookmark(String(data.url || ""));
 
                 openInternalPage(tab, tab.url);
@@ -15700,10 +15700,10 @@ window.addEventListener("message", event => {
             break;
 
         case "history-clear":
-            if (trusted && tab.url === "creativum://history") {
+            if (trusted && tab.url === "clayium://history") {
                 historyData = [];
 
-                save("creativum_history", historyData);
+                save("clayium_history", historyData);
 
                 openInternalPage(tab, tab.url);
 
@@ -15712,14 +15712,14 @@ window.addEventListener("message", event => {
             break;
 
         case "notes-save":
-            if (trusted && tab.url === "creativum://notes" && typeof data.text === "string") {
-                save("creativum_notes", data.text.slice(0, 200000));
+            if (trusted && tab.url === "clayium://notes" && typeof data.text === "string") {
+                save("clayium_notes", data.text.slice(0, 200000));
             }
             break;
 
         case "todo-save":
-            if (trusted && tab.url === "creativum://todo" && Array.isArray(data.items)) {
-                save("creativum_todo", data.items
+            if (trusted && tab.url === "clayium://todo" && Array.isArray(data.items)) {
+                save("clayium_todo", data.items
                     .filter(item => item && typeof item.text === "string")
                     .map(item => ({text: String(item.text).slice(0, 200), done: item.done === true}))
                     .slice(0, 500));
@@ -15766,7 +15766,7 @@ window.addEventListener("message", event => {
 
 /* RELAUNCH */
 
-const SESSION_KEY = "creativum_session";
+const SESSION_KEY = "clayium_session";
 
 /* The open tabs, kept for reopening them later. Incognito tabs are
    left out unless the keep-incognito experiment is on. */
@@ -15777,7 +15777,7 @@ function saveSession() {
             active: activeId,
             tabs: tabs
                 .filter(tab => !tab.isIncognito
-                    || flagEnabled("creativum-keep-incognito"))
+                    || flagEnabled("clayium-keep-incognito"))
                 .map(tab => ({
                     id: tab.id,
                     url: tab.url,
@@ -15793,9 +15793,9 @@ function saveSession() {
 }
 
 function relaunchBrowser() {
-    setStatus("Relaunching Creativum...");
+    setStatus("Relaunching Clayium...");
 
-    if (flagEnabled("creativum-session-restore")) saveSession();
+    if (flagEnabled("clayium-session-restore")) saveSession();
 
     location.reload();
 }
@@ -15817,8 +15817,8 @@ function takeSession() {
 }
 
 function openInitialTabs() {
-    const session = flagEnabled("creativum-session-restore")
-        || flagEnabled("creativum-persistent-session")
+    const session = flagEnabled("clayium-session-restore")
+        || flagEnabled("clayium-persistent-session")
         ? takeSession()
         : null;
 
@@ -15857,9 +15857,9 @@ function openInitialTabs() {
     openSetupIfNeeded();
 }
 
-/* Creativum pages open in a tab of their own, but never twice. */
+/* Clayium pages open in a tab of their own, but never twice. */
 
-function openCreativumPage(url) {
+function openClayiumPage(url) {
     const existing = tabs.find(tab => tab.url === url);
 
     if (existing) {
@@ -15871,11 +15871,11 @@ function openCreativumPage(url) {
     }
 }
 
-/* The first start shows the setup page once; creativum://setup shows it
+/* The first start shows the setup page once; clayium://setup shows it
    again whenever wanted. */
 function openSetupIfNeeded() {
-    if (load("creativum_setup_done", false)) return;
-    createTab("creativum://setup", { incognito: false });
+    if (load("clayium_setup_done", false)) return;
+    createTab("clayium://setup", { incognito: false });
 }
 
 /* INITIALIZE */
@@ -15937,7 +15937,7 @@ window.addEventListener("blur", hideContextMenu);
    when the page goes away, so they can be reopened next time. */
 
 window.addEventListener("pagehide", () => {
-    if (flagEnabled("creativum-persistent-session")) saveSession();
+    if (flagEnabled("clayium-persistent-session")) saveSession();
 });
 
 </script>
